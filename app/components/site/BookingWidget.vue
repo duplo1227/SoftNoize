@@ -1,0 +1,97 @@
+<script setup lang="ts">
+// Booking wrapper. Pages only use <SiteBookingWidget>; switching the provider
+// (Cal.com now, own booking system later) never touches page code.
+// Cal.com is click-to-load: nothing is requested from cal.com before the click.
+const props = withDefaults(defineProps<{ provider?: 'calcom' | 'form' }>(), { provider: 'calcom' })
+
+const { t, locale } = useI18n()
+const { track } = useAnalytics()
+const config = useRuntimeConfig().public
+
+const calLink = computed(() => config.calLink as string)
+const useCal = computed(() => props.provider === 'calcom' && !!calLink.value)
+const state = ref<'idle' | 'loading' | 'ready'>('idle')
+const container = ref<HTMLElement | null>(null)
+
+type CalFn = ((...args: unknown[]) => void) & { loaded?: boolean, ns?: Record<string, unknown>, q?: unknown[] }
+declare global { interface Window { Cal?: CalFn } }
+
+function loadCal() {
+  if (state.value !== 'idle') return
+  state.value = 'loading'
+  track('booking_start', { provider: 'calcom' })
+
+  // Official Cal.com embed loader (inline)
+  ;(function (C: Window, A: string, L: string) {
+    const p = (a: { q: unknown[] }, ar: unknown) => { a.q.push(ar) }
+    const d = C.document
+    C.Cal = C.Cal || (function (...args: unknown[]) {
+      const cal = C.Cal as CalFn & { q: unknown[], ns: Record<string, CalFn & { q: unknown[] }> }
+      if (!cal.loaded) {
+        cal.ns = {}
+        cal.q = cal.q || []
+        const s = d.createElement('script')
+        s.src = A
+        d.head.appendChild(s)
+        cal.loaded = true
+      }
+      if (args[0] === L) {
+        const api = function (...a: unknown[]) { p(api as unknown as { q: unknown[] }, a) } as CalFn & { q: unknown[] }
+        const namespace = args[1] as string
+        api.q = api.q || []
+        if (typeof namespace === 'string') {
+          cal.ns[namespace] = cal.ns[namespace] || api
+          p(cal.ns[namespace]!, args)
+          p(cal, ['initNamespace', namespace])
+        }
+        else p(cal, args)
+        return
+      }
+      p(cal, args)
+    }) as CalFn
+  })(window, 'https://app.cal.com/embed/embed.js', 'init')
+
+  const Cal = window.Cal!
+  Cal('init', 'trial', { origin: 'https://cal.com' })
+  const ns = (Cal as unknown as { ns: Record<string, CalFn> }).ns.trial!
+  ns('inline', {
+    elementOrSelector: container.value,
+    calLink: calLink.value,
+    layout: 'month_view',
+    config: { locale: locale.value === 'uk' ? 'uk' : locale.value, utm: utmSummary() },
+  })
+  ns('ui', { hideEventTypeDetails: false, layout: 'month_view', cssVarsPerTheme: { light: { 'cal-brand': '#7d3c53' } } })
+  ns('on', {
+    action: 'bookingSuccessful',
+    callback: () => track('booking_complete', { provider: 'calcom' }),
+  })
+  ns('on', { action: 'linkReady', callback: () => { state.value = 'ready' } })
+}
+</script>
+
+<template>
+  <section id="booking" class="bg-surface-container py-space-xl" aria-labelledby="booking-title">
+    <div class="container-sn">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 id="booking-title" class="h-section">{{ t('booking.title') }}</h2>
+        <p class="mt-3 text-body-md text-on-surface-variant">{{ t('booking.text') }}</p>
+      </div>
+
+      <div v-if="useCal" class="mt-space-lg overflow-hidden rounded-lg border border-surface-container-highest bg-surface shadow-float">
+        <div v-show="state !== 'idle'" ref="container" class="min-h-[640px] w-full" />
+        <div v-if="state === 'idle'" class="flex min-h-[320px] flex-col items-center justify-center gap-4 p-8 text-center">
+          <Icon name="material-symbols:calendar-month-outline" class="h-12 w-12 text-primary-container" aria-hidden="true" />
+          <button type="button" class="btn-primary" @click="loadCal">{{ t('booking.show') }}</button>
+          <p class="max-w-md text-label-sm text-on-surface-variant">{{ t('booking.notice') }}</p>
+        </div>
+        <p v-if="state === 'loading'" class="p-4 text-center text-on-surface-variant" role="status">{{ t('booking.loading') }}</p>
+      </div>
+
+      <div class="mt-space-lg flex flex-col items-center gap-4">
+        <p v-if="!useCal" class="max-w-2xl text-center text-body-md text-on-surface-variant">{{ t('booking.unavailable') }}</p>
+        <h3 v-else class="font-serif text-headline-sm text-on-surface">{{ t('booking.fallbackTitle') }}</h3>
+        <LeadForm form-name="lead" source="trial" />
+      </div>
+    </div>
+  </section>
+</template>

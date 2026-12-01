@@ -1,0 +1,203 @@
+{
+  "brand": {
+    "tagline": "Studio wokalne Wrocław",
+    "claim": "Od pierwszej lekcji do pierwszego występu — śpiewaj swobodnie, bez spięć."
+  },
+  "a11y": {
+    "skip": "Przejdź do treści",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "language": "Język strony",
+    "breadcrumbs": "Ścieżka nawigacji",
+    "mainNav": "Menu główne"
+  },
+  "nav": {
+    "home": "Strona główna",
+    "lessons": "Zajęcia",
+    "vocal": "Wokal",
+    "mix": "Śpiew mikstem",
+    "voice": "Emisja głosu",
+    "solfege": "Solfeż",
+    "prices": "Cennik",
+    "stage": "Pierwszy występ",
+    "voucher": "Voucher",
+    "about": "O mnie",
+    "blog": "Blog",
+    "reviews": "Opinie",
+    "contact": "Kontakt",
+    "terms": "Regulamin",
+    "privacy": "Polityka prywatności",
+    "trial": "Lekcja próbna"
+  },
+  "footer": {
+    "lessons": "Zajęcia",
+    "contact": "Kontakt",
+    "info": "Informacje",
+    "social": "Znajdziesz nas też tu",
+    "cookieSettings": "Ustawienia cookies",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "languages": "Strona dostępna w językach:"
+  },
+  "todo": {
+    "label": "do uzupełnienia",
+    "address": "adres",
+    "postcode": "kod pocztowy",
+    "phone": "telefon",
+    "email": "e-mail",
+    "hours": "godziny zajęć",
+    "link": "link",
+    "teacherName": "Imię Nazwisko",
+    "teacherFirstName": "Imię",
+    "replyTime": "kilku godzin"
+  },
+  "contact": {
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "messengers": "Komunikatory",
+    "hours": "Godziny zajęć",
+    "heading": "Soft Noize, lekcje śpiewu"
+  },
+  "messenger": {
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "viber": "Viber"
+  },
+  "price": {
+    "currency": "zł",
+    "free": "bezpłatnie",
+    "perLesson": "{price} zł za lekcję",
+    "minutes": "{n} min",
+    "validWeeks": "ważny {n} tygodni",
+    "asAbove": "jak wyżej",
+    "item": "Wariant",
+    "includes": "Co obejmuje",
+    "for": "Dla kogo",
+    "cost": "Cena",
+    "featured": "Od techniki do sceny"
+  },
+  "products": {
+    "trial": { "name": "Lekcja próbna", "includes": "60 min: poznajemy Twój głos i ustalamy plan" },
+    "lesson1h": { "name": "Lekcja 1 h", "includes": "ćwiczenia i praca nad jedną piosenką", "voucherFor": "na spróbowanie, jako dodatek do innego prezentu" },
+    "lesson2h": { "name": "Lekcja 2 h", "includes": "pełna lekcja: technika, piosenka, solfeż", "voucherFor": "pełna lekcja z pracą nad wybraną piosenką" },
+    "start": { "name": "Pakiet „Start”", "includes": "4 lekcje po 2 h", "voucherFor": "4 lekcje dla kogoś, kto chce zacząć regularnie" },
+    "stage": { "name": "Pakiet „Pierwsza scena”", "includes": "8 lekcji po 2 h, próba, występ na wieczorze karaoke i nagranie wideo", "voucherFor": "8 lekcji i występ na wieczorze karaoke" },
+    "voucher": { "name": "Voucher prezentowy", "includes": "dowolna lekcja lub pakiet" }
+  },
+  "cta": {
+    "trial": "Zapisz się na darmową lekcję próbną",
+    "bandTitle": "Zacznij od darmowej lekcji próbnej",
+    "bandText": "Około godziny, bez oceniania i bez zobowiązań. Wychodzisz z planem, od czego zacząć.",
+    "messageUs": "Wolisz napisać? Odpowiemy na WhatsApp lub Telegramie."
+  },
+  "booking": {
+    "title": "Wybierz termin lekcji próbnej",
+    "text": "Kalendarz pokazuje wolne terminy. Wybierasz godzinę, zostawiasz imię i kontakt — i gotowe.",
+    "show": "Pokaż wolne terminy",
+    "loading": "Wczytujemy kalendarz…",
+    "notice": "Kalendarz rezerwacji dostarcza Cal.com. Wczyta się dopiero po kliknięciu.",
+    "unavailable": "Kalendarz rezerwacji nie jest jeszcze podłączony. Zostaw kontakt poniżej, a zaproponujemy termin.",
+    "fallbackTitle": "Wolisz, żebyśmy się odezwali?"
+  },
+  "form": {
+    "title": "Napisz do nas",
+    "name": "Imię",
+    "contact": "Telefon lub e-mail",
+    "language": "Język zajęć",
+    "message": "Wiadomość",
+    "messageHint": "Np. co chcesz śpiewać albo kiedy Ci pasuje.",
+    "consent": "Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na wiadomość. Szczegóły w",
+    "consentLink": "polityce prywatności",
+    "submit": "Wyślij",
+    "sending": "Wysyłamy…",
+    "success": "Dziękujemy! Wiadomość dotarła. Odezwiemy się najszybciej, jak to możliwe.",
+    "error": "Nie udało się wysłać wiadomości. Spróbuj jeszcze raz albo napisz do nas na WhatsApp.",
+    "required": "To pole jest potrzebne, żebyśmy mogli odpowiedzieć.",
+    "invalidContact": "Wpisz numer telefonu lub adres e-mail.",
+    "consentRequired": "Potrzebujemy Twojej zgody, żeby odpowiedzieć na wiadomość.",
+    "langPl": "polski",
+    "langUk": "ukraiński",
+    "langRu": "rosyjski",
+    "honeypot": "Nie wypełniaj tego pola"
+  },
+  "voucher": {
+    "choose": "Wybierz voucher",
+    "recipient": "Imię obdarowanej osoby",
+    "wishes": "Krótkie życzenia (opcjonalnie)",
+    "buy": "Kup voucher",
+    "redirecting": "Przechodzimy do płatności…",
+    "error": "Nie udało się rozpocząć płatności. Spróbuj ponownie za chwilę.",
+    "offlineNote": "Płatność online uruchamiamy wkrótce. Zostaw zamówienie, a prześlemy dane do przelewu i voucher w PDF na e-mail.",
+    "order": "Zamów voucher",
+    "validity": "Voucher jest ważny {n} miesięcy od zakupu.",
+    "successTitle": "Dziękujemy za zakup!",
+    "successText": "Voucher w PDF jest już w drodze na Twój e-mail. Jeśli nie dotrze w ciągu kilku minut, zajrzyj do spamu albo napisz do nas.",
+    "cancelText": "Płatność została przerwana. Możesz spróbować jeszcze raz."
+  },
+  "media": {
+    "audio": "Nagranie audio pojawi się tutaj",
+    "video": "Wideo pojawi się tutaj",
+    "gallery": "Galeria pojawi się tutaj",
+    "photos": "Zdjęcia pojawią się tutaj",
+    "reviews": "Opinie pojawią się tutaj",
+    "map": "Mapa",
+    "mapLoad": "Pokaż mapę Google",
+    "mapNotice": "Mapa wczyta się z Google dopiero po kliknięciu.",
+    "voucher-preview": "Podgląd vouchera",
+    "play": "Odtwórz",
+    "pause": "Pauza",
+    "videoPlay": "Odtwórz wideo"
+  },
+  "faq": {
+    "title": "Najczęstsze pytania"
+  },
+  "cookies": {
+    "title": "Pliki cookies",
+    "text": "Używamy niezbędnych plików cookies, żeby strona działała. Za Twoją zgodą także analitycznych i marketingowych, które pomagają nam zrozumieć, skąd przychodzisz i co jest przydatne.",
+    "acceptAll": "Akceptuj wszystkie",
+    "reject": "Odrzuć",
+    "settings": "Ustawienia",
+    "save": "Zapisz wybór",
+    "necessary": "Niezbędne",
+    "necessaryText": "Potrzebne do działania strony i zapamiętania Twojego wyboru. Zawsze włączone.",
+    "analytics": "Analityczne",
+    "analyticsText": "Google Analytics: anonimowe statystyki odwiedzin.",
+    "marketing": "Marketingowe",
+    "marketingText": "Meta Pixel i Google Ads: mierzenie skuteczności reklam.",
+    "more": "Więcej w"
+  },
+  "langBanner": {
+    "text": "Ta strona jest dostępna po polsku.",
+    "go": "Przejdź",
+    "dismiss": "Zamknij"
+  },
+  "notFound": {
+    "title": "Nie ma takiej strony",
+    "text": "Może link jest nieaktualny albo w adresie wkradła się literówka. Nic się nie stało — zacznij od strony głównej.",
+    "home": "Strona główna"
+  },
+  "legal": {
+    "placeholder": "Treść tej sekcji zostanie uzupełniona po konsultacji prawnej.",
+    "terms": {
+      "h1": "Regulamin",
+      "title": "Regulamin zajęć | Soft Noize",
+      "description": "Regulamin lekcji śpiewu w Soft Noize: rezerwacja, płatności, lekcja próbna, przekładanie zajęć, ważność pakietów i voucherów.",
+      "sections": ["Usługodawca", "Rezerwacja", "Płatności", "Lekcja próbna", "Przekładanie i odwoływanie zajęć", "Ważność pakietów i voucherów", "Zwroty", "Prawo odstąpienia od umowy (14 dni) przy zakupie online", "Reklamacje i kontakt"]
+    },
+    "privacy": {
+      "h1": "Polityka prywatności",
+      "title": "Polityka prywatności | Soft Noize",
+      "description": "Jak Soft Noize przetwarza dane osobowe: formularze, rezerwacje, pliki cookies, Twoje prawa i kontakt.",
+      "sections": ["Administrator danych", "Jakie dane zbieramy (formularze i rezerwacje)", "Cel i podstawa prawna", "Podmioty przetwarzające (Netlify, Cal.com, Google Analytics, Meta, Stripe, usługa wysyłki e-maili)", "Pliki cookies i zmiana zgody", "Okres przechowywania", "Twoje prawa", "Kontakt"]
+    }
+  },
+  "blog": {
+    "empty": "Pierwsze artykuły są w przygotowaniu.",
+    "readingTime": "{n} min czytania",
+    "toc": "Spis treści",
+    "related": "Więcej na ten temat"
+  },
+  "stage": {
+    "nextEvening": "Najbliższy wieczór"
+  }
+}

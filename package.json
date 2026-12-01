@@ -1,0 +1,34 @@
+{
+  "name": "soft-noize",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "import-copy": "node scripts/import-copy.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@iconify-json/material-symbols": "^1.2.101",
+    "@netlify/functions": "^6.1.2",
+    "@nuxt/content": "^3.17.0",
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/icon": "^2.6.4",
+    "@nuxt/image": "^2.2.1",
+    "@nuxtjs/i18n": "^10.7.0",
+    "@nuxtjs/seo": "^5.3.16",
+    "@tailwindcss/vite": "^4.3.5",
+    "nuxt": "^4.7.1",
+    "stripe": "^23.2.0",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.46",
+    "vue-router": "^5.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.14"
+  }
+}

@@ -1,0 +1,67 @@
+[build]
+  command = "npm run generate"
+  publish = ".output/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# /pl and /pl/* -> root (Polish has no prefix)
+[[redirects]]
+  from = "/pl"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pl/*"
+  to = "/:splat"
+  status = 301
+  force = true
+
+# /ua -> /uk (people type the country code)
+[[redirects]]
+  from = "/ua"
+  to = "/uk"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ua/*"
+  to = "/uk/:splat"
+  status = 301
+  force = true
+
+# www -> bare domain (domain to be confirmed, see mdreadme/09)
+[[redirects]]
+  from = "https://www.softnoize.pl/*"
+  to = "https://softnoize.pl/:splat"
+  status = 301
+  force = true
+
+# Localized 404 pages
+[[redirects]]
+  from = "/ru/*"
+  to = "/ru/404"
+  status = 404
+[[redirects]]
+  from = "/uk/*"
+  to = "/uk/404"
+  status = 404
+[[redirects]]
+  from = "/*"
+  to = "/404"
+  status = 404
+
+[[headers]]
+  for = "/_nuxt/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

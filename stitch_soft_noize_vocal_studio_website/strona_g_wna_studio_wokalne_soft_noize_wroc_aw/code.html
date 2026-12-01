@@ -1,0 +1,723 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Source+Sans+3:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-container":"#c9c4ba","on-secondary-fixed":"#3c0803","error-container":"#ffdad6","on-primary-fixed":"#3a061d","on-tertiary-fixed":"#1d1b15","tertiary-fixed":"#e8e2d8","on-error":"#ffffff","on-primary":"#ffffff","on-tertiary-fixed-variant":"#49463f","primary-container":"#7d3c53","surface-container-low":"#f6f3ef","tertiary-fixed-dim":"#cbc6bc","on-error-container":"#93000a","background":"#fcf9f5","secondary":"#93493c","surface-container":"#f0edea","surface":"#fcf9f5","primary-fixed":"#ffd9e2","primary-fixed-dim":"#ffb0c8","on-primary-fixed-variant":"#713249","primary":"#61253c","on-secondary":"#ffffff","on-surface-variant":"#524347","on-secondary-fixed-variant":"#753227","surface-container-highest":"#e5e2de","tertiary":"#3d3a33","surface-bright":"#fcf9f5","on-background":"#1c1c1a","error":"#ba1a1a","secondary-fixed-dim":"#ffb4a6","on-primary-container":"#ffadc6","secondary-fixed":"#ffdad4","on-secondary-container":"#783529","inverse-primary":"#ffb0c8","on-surface":"#1c1c1a","inverse-on-surface":"#f3f0ed","outline-variant":"#d6c1c6","surface-tint":"#8d4960","surface-variant":"#e5e2de","outline":"#847377","surface-dim":"#dcdad6","secondary-container":"#fea08f","surface-container-lowest":"#ffffff","surface-container-high":"#eae8e4","inverse-surface":"#31302e","on-tertiary":"#ffffff","tertiary-container":"#545149"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xs":"0.5rem","gutter":"1.5rem","space-md":"1.25rem","gutter-mobile":"1rem","space-sm":"0.75rem","space-lg":"2rem","space-xl":"3.5rem","margin-mobile":"1.25rem","margin":"3rem"},fontFamily:{"headline-xl":["Playfair Display"],"headline-xl-mobile":["Playfair Display"],"headline-md":["Playfair Display"],"label-md":["\"Source Sans 3\""],"label-sm":["\"Source Sans 3\""],"body-md":["\"Source Sans 3\""],"body-lg":["\"Source Sans 3\""],"headline-lg-mobile":["Playfair Display"],"label-lg":["\"Source Sans 3\""],"headline-sm":["Playfair Display"],"headline-lg":["Playfair Display"]},fontSize:{"headline-xl":["56px",{"lineHeight":"68px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"38px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.06em","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"body-md":["18px",{"lineHeight":"30px","fontWeight":"400"}],"body-lg":["20px",{"lineHeight":"34px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"600"}],"label-lg":["16px",{"lineHeight":"24px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-sm":["22px",{"lineHeight":"30px","fontWeight":"500"}],"headline-lg":["40px",{"lineHeight":"50px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="sticky top-0 z-50 bg-[#FCF9F5]/95 backdrop-blur-md border-b border-[#E8E4DF] transition-all">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <!-- Left: Logo Brand Mark -->
+    <a href="#" data-path="strona-glowna" class="flex items-center gap-3 focus:outline-none">
+      <div class="w-9 h-9 rounded-lg bg-[#7D3C53]/10 text-[#7D3C53] flex items-center justify-center flex-shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path>
+        </svg>
+      </div>
+      <div>
+        <span class="text-xl font-bold tracking-tight text-[#1F1F1E] font-serif block leading-tight">Soft Noize</span>
+        <span class="text-[11px] font-medium tracking-wider uppercase text-[#7D7571] block">Studio Wokalne Wrocław</span>
+      </div>
+    </a>
+
+    <!-- Center: Main Navigation -->
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="#" data-path="strona-glowna" class="text-sm font-semibold tracking-normal text-[#1F1F1E] border-b-2 border-[#7D3C53] py-2 px-1 relative transition-colors leading-normal">Strona główna</a>
+      <div class="relative group">
+        <button type="button" class="flex items-center gap-1 text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal focus:outline-none">
+          <span>Lekcje</span>
+          <svg class="w-4 h-4 text-[#7D7571] group-hover:text-[#1F1F1E] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:flex flex-col w-56 bg-[#FCF9F5] border border-[#E8E4DF] rounded-lg shadow-lg py-2 z-50 mt-1">
+          <a href="#" data-path="wokal-i-technika" class="px-4 py-2.5 text-sm text-[#4A4643] hover:bg-[#F0EDE8] hover:text-[#1F1F1E] transition-colors">Wokal &amp; Technika</a>
+          <a href="#" data-path="glos-mieszany-mix" class="px-4 py-2.5 text-sm text-[#4A4643] hover:bg-[#F0EDE8] hover:text-[#1F1F1E] transition-colors">Głos Mieszany / Mix</a>
+          <a href="#" data-path="emisja-i-ustawienie-glosu" class="px-4 py-2.5 text-sm text-[#4A4643] hover:bg-[#F0EDE8] hover:text-[#1F1F1E] transition-colors">Emisja i Ustawienie Głosu</a>
+          <a href="#" data-path="solfez-i-ksztalcenie-sluchu" class="px-4 py-2.5 text-sm text-[#4A4643] hover:bg-[#F0EDE8] hover:text-[#1F1F1E] transition-colors">Solfeż i Kształcenie Słuchu</a>
+        </div>
+      </div>
+      <a href="#" data-path="cennik" class="text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal">Cennik</a>
+      <a href="#" data-path="pierwszy-wystep" class="text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal">Pierwszy występ</a>
+      <a href="#" data-path="voucher-prezentowy" class="text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal">Voucher prezentowy</a>
+      <a href="#" data-path="o-nauczycielu" class="text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal">O nauczycielu</a>
+      <a href="#" data-path="blog" class="text-sm font-medium tracking-normal text-[#4A4643] hover:text-[#1F1F1E] transition-colors py-2 px-1 leading-normal">Blog</a>
+    </nav>
+
+    <!-- Right: Actions Cluster -->
+    <div class="flex items-center gap-5">
+      <div class="flex items-center bg-[#F0EDE8] p-1 rounded-full text-xs font-semibold">
+        <span class="px-2.5 py-1 bg-white text-[#1F1F1E] rounded-full shadow-sm select-none">PL</span>
+        <span class="px-2.5 py-1 text-[#7D7571] hover:text-[#1F1F1E] cursor-pointer select-none transition-colors">RU</span>
+        <span class="px-2.5 py-1 text-[#7D7571] hover:text-[#1F1F1E] cursor-pointer select-none transition-colors">UK</span>
+      </div>
+      <a href="#cennik" data-path="rezerwacja-lekcji-probnej" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-[#7D3C53] hover:bg-[#682E43] shadow-sm hover:shadow transition-all whitespace-nowrap">Zapisz się na lekcję próbną</a>
+    </div>
+  </div>
+</header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO -->
+<section class="relative w-full bg-surface-container-low overflow-hidden py-space-xl lg:py-24">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center">
+<!-- Left Content Column -->
+<div class="lg:col-span-7 flex flex-col gap-6 z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container border border-surface-container-highest w-fit shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Kameralne studio wokalne we Wrocławiu · Rynek / Ruska</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+          Od pierwszej lekcji do Twojego <span class="italic font-normal text-primary">pierwszego występu</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Indywidualne lekcje śpiewu i solfeżu dla dorosłych i młodzieży (18–65 lat). Bez pośpiechu, bez oceny — w bezpiecznej, akustycznie dopracowanej przestrzeni w centrum Wrocławia.
+        </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center min-h-[48px] px-space-lg bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary shadow-sm hover:shadow-md transition-all duration-200 text-center" data-path="rezerwacja-lekcji-probnej" href="#">
+            Umów lekcję próbną (60 min)
+          </a>
+<button class="inline-flex items-center justify-center min-h-[48px] px-space-md bg-surface text-on-surface font-label-lg text-label-lg rounded-lg border border-surface-container-highest hover:bg-surface-container transition-colors duration-150 gap-2" type="button">
+<span class="material-symbols-outlined text-primary text-[20px]">play_circle</span>
+<span>Zobacz jak uczymy (wideo 2 min)</span>
+</button>
+</div>
+<!-- Trust Highlights -->
+<div class="pt-6 border-t border-surface-container-highest flex flex-wrap items-center gap-y-3 gap-x-6 text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>1 na 1 z nauczycielem</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Od zera i dla średniozaawansowanych</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Języki: PL / RU / UK</span>
+</div>
+</div>
+</div>
+<!-- Right Visual Column -->
+<div class="lg:col-span-5 relative">
+<div class="relative mx-auto max-w-[420px] lg:max-w-none">
+<!-- Background geometric tone -->
+<div class="absolute -top-4 -right-4 w-72 h-72 rounded-full bg-secondary-fixed/30 filter blur-3xl -z-10"></div>
+<div class="relative bg-surface rounded-xl overflow-hidden shadow-xl border border-surface-container-highest">
+<img class="w-full h-[460px] object-cover object-center" data-alt="A portrait of vocal instructor Ewa Malinowska in an intimate warm-toned music studio in Wrocław with sound diffusers on the oak wall, warm soft studio lighting, an elegant Yamaha grand piano and high-end vintage Shure microphone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiX42auZmPNabDXF9XLYFK441hjdIiUwknHsy1UQTDr-YeI-5UKf5XHKJTMKh0Zx1ZacO2BhGhnAxuMStrHLv0XHPsR9SqvCT_X4P2ijR20xw-U_ktzTJkyxrchA0h_CQauRbVjvG8wg1Sev4e3qOe9qw4zl6EFLySmayJ5za1vrIaUDbp1Kv9MXyvuk27aLwPVkj0D-CB5sjFvH5u71szZXmd_wSzfx8XREItiXs">
+<div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-on-surface/90 via-on-surface/50 to-transparent p-6 text-surface">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] leading-tight text-surface">Ewa Malinowska</h4>
+<p class="font-label-sm text-surface-container-highest text-[13px]">Wokalistka &amp; certyfikowany pedagog głosu</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Subtle Overlapping Tag Card -->
+<div class="absolute -bottom-5 -left-4 sm:-left-6 bg-surface-container p-4 rounded-lg border border-surface-container-highest shadow-md hidden sm:flex items-center gap-3 max-w-[260px]">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold leading-tight">Kameralna akustyka</span>
+<span class="font-label-sm text-[12px] text-on-surface-variant">Bezpieczne warunki i cisza studyjna</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: DLA KOGO JEST STUDIO -->
+<section class="py-space-xl bg-surface">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Twoja przestrzeń do rozwoju</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Śpiew bez barier — niezależnie od wieku i doświadczenia</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">Nie potrzebujesz żadnych wcześniejszych przygotowań ani ukończonych szkół muzycznych. Każda lekcja jest dostosowana do Twojego naturalnego tempa.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-surface-container-highest flex flex-col justify-between hover:border-outline-variant transition-colors duration-150">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-5 text-primary">
+<span class="material-symbols-outlined text-[26px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-3">Zupełnie początkujący</h3>
+<p class="font-body-md text-[16px] leading-relaxed text-on-surface-variant">
+              Chcesz zacząć od podstaw, wstydzisz się śpiewać przy innych i marzysz o odnalezieniu własnej swobody wokalnej w przyjaznej, cichej atmosferze.
+            </p>
+</div>
+<div class="pt-6 mt-4 border-t border-surface-container-highest flex items-center gap-2 text-primary font-label-md text-label-md">
+<span>Krok po kroku</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-surface-container-highest flex flex-col justify-between hover:border-outline-variant transition-colors duration-150">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-5 text-primary">
+<span class="material-symbols-outlined text-[26px]">music_note</span>
+</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-3">Dorośli śpiewający dla siebie</h3>
+<p class="font-body-md text-[16px] leading-relaxed text-on-surface-variant">
+              Śpiewasz w aucie lub pod prysznicem i chcesz poznać możliwości swojego naturalnego głosu bez spinania krtani, chrypki i uczucia zmęczenia.
+            </p>
+</div>
+<div class="pt-6 mt-4 border-t border-surface-container-highest flex items-center gap-2 text-primary font-label-md text-label-md">
+<span>Bezpieczna emisja</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-surface-container-highest flex flex-col justify-between hover:border-outline-variant transition-colors duration-150">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-5 text-primary">
+<span class="material-symbols-outlined text-[26px]">mic</span>
+</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-3">Karaoke &amp; pierwszy występ</h3>
+<p class="font-body-md text-[16px] leading-relaxed text-on-surface-variant">
+              Masz ulubioną piosenkę i chcesz ją zaśpiewać czysto, pewnie i z autentycznym wyrazem na scenie, domówce lub podczas rodzinnej uroczystości.
+            </p>
+</div>
+<div class="pt-6 mt-4 border-t border-surface-container-highest flex items-center gap-2 text-primary font-label-md text-label-md">
+<span>Praktyka sceniczna</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-surface-container-highest flex flex-col justify-between hover:border-outline-variant transition-colors duration-150">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-5 text-primary">
+<span class="material-symbols-outlined text-[26px]">tune</span>
+</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-3">Egzaminy, chóry &amp; solfeż</h3>
+<p class="font-body-md text-[16px] leading-relaxed text-on-surface-variant">
+              Potrzebujesz profesjonalnej emisji głosu, czystego strojenia w wielogłosie, biegłego czytania nut i pewności intonacyjnej w trudnym materiale.
+            </p>
+</div>
+<div class="pt-6 mt-4 border-t border-surface-container-highest flex items-center gap-2 text-primary font-label-md text-label-md">
+<span>Trening słuchu</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: CZEGO SIĘ NAUCZYSZ -->
+<section class="py-space-xl bg-surface-container">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-4">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Praktyczny program wokalny</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Czego nauczysz się w Soft Noize?</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Łączymy współczesną fizjologię głosu z muzykalnością. Bez sztucznego napinania i archaicznych, szkodliwych metod.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Skill 1 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Swobodny oddech i zniesienie napięć</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Uwolnienie gardła, mięśni żuchwy i krtani. Uczymy fizjologicznego podparcia oddechowego (apoggio), które daje poczucie lekkości w klatce piersiowej.</p>
+</div>
+<!-- Skill 2 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Głos mieszany (Mix voice) &amp; rejestry</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Płynne przejście między rejestrem piersiowym a głowowym bez nagłych załamań głosu, zaciskania i forsownego krzyku na wysokich dźwiękach.</p>
+</div>
+<!-- Skill 3 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Praca nad Twoją ulubioną piosenką</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Ty wybierasz repertuar: pop, indie, jazz, rock lub ballady. Rozkładamy utwór na czynniki pierwsze, pracując nad frazowaniem i właściwą tonacją pod Twój głos.</p>
+</div>
+<!-- Skill 4 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Solfeż, rytm i kształcenie słuchu</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Zrozumienie melodii, interwałów, intonacji i zapisów nutowych krok po kroku. Pozbędziesz się lęku przed fałszowaniem dzięki uświadomionemu słuchowi.</p>
+</div>
+<!-- Skill 5 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">05</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Praca z mikrofonem i akustyka</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Prawidłowe nawyki pracy ze sprzętem dynamicznym i pojemnościowym, regulacja odległości, eliminacja przesterów oraz oswajanie odsłuchu studyjnego.</p>
+</div>
+<!-- Skill 6 -->
+<div class="bg-surface p-7 rounded-lg border border-surface-container-highest shadow-sm">
+<span class="font-headline-sm text-secondary block mb-2">06</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Pewność siebie i interpretacja</h3>
+<p class="font-body-md text-[16px] text-on-surface-variant">Przełamanie paraliżującego lęku przed słuchaczami. Odkrywamy Twoją artystyczną osobowość, by śpiew był szczery, przekonujący i pełen emocji.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: TWOJA DROGA (TIMELINE) -->
+<section class="py-space-xl bg-surface">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Przejrzysty proces nauki</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Twoja droga: 4 etapy do pewnego głosu</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Drogowskaz, który pozwala uniknąć chaosu i widzieć realny postęp z miesiąca na miesiąc.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+<!-- Step 1 -->
+<div class="relative bg-surface-container-low p-6 rounded-lg border border-surface-container-highest">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary font-headline-sm text-[18px] flex items-center justify-center mb-4">1</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-2">Lekcja próbna i diagnoza</h3>
+<p class="font-body-md text-[15px] leading-relaxed text-on-surface-variant">
+            Poznajemy Twoje marzenia i cele. Diagnozujemy skalę, barwę oraz nawyki oddechowe w spokojnej, bezstresowej rozmowie przy pianinie.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="relative bg-surface-container-low p-6 rounded-lg border border-surface-container-highest">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary font-headline-sm text-[18px] flex items-center justify-center mb-4">2</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-2">Fundamenty techniki</h3>
+<p class="font-body-md text-[15px] leading-relaxed text-on-surface-variant">
+            Ćwiczenia oddechowe, uruchomienie naturalnych rezonatorów i odnalezienie Twojego naturalnego, nieobciążonego brzmienia bez wysiłku.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="relative bg-surface-container-low p-6 rounded-lg border border-surface-container-highest">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary font-headline-sm text-[18px] flex items-center justify-center mb-4">3</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-2">Twój repertuar</h3>
+<p class="font-body-md text-[15px] leading-relaxed text-on-surface-variant">
+            Przeniesienie techniki na konkretny utwór; dopracowanie dynamiki, frazowania, ekspresji i czystości intonacji w każdej frazie.
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="relative bg-surface-container-low p-6 rounded-lg border border-surface-container-highest">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-headline-sm text-[18px] flex items-center justify-center mb-4">4</div>
+<h3 class="font-headline-sm text-[20px] text-on-surface mb-2">Pierwszy występ na żywo</h3>
+<p class="font-body-md text-[15px] leading-relaxed text-on-surface-variant">
+            Opcjonalny, niezwykle ciepły wieczór wokalny studia dla uczniów i bliskich w przyjaznym wrocławskim klubie muzycznym.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: POSŁUCHAJ EFEKTÓW UCZNIÓW (AUDIO COMPONENT) -->
+<section class="py-space-xl bg-surface-container-high">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Rzetelne rezultaty</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Posłuchaj efektów uczniów</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Efekty po 8–12 tygodniach regularnej pracy 1 raz w tygodniu. Bez sztucznego autotune — czysty dźwięk z mikrofonu studyjnego.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Student 1 -->
+<div class="bg-surface rounded-lg p-6 sm:p-8 border border-surface-container-highest shadow-sm">
+<div class="flex items-center justify-between mb-6 pb-4 border-b border-surface-container-highest">
+<div>
+<h3 class="font-headline-sm text-[20px] text-on-surface">Marta, 34 lata</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Początkująca · Praca biurowa · Utwór: "Valerie"</p>
+</div>
+<span class="px-2.5 py-1 bg-surface-container rounded-full font-label-sm text-[12px] text-primary font-semibold">10 tygodni nauki</span>
+</div>
+<!-- Audio Row: BEFORE -->
+<div class="mb-5">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface mb-2">
+<span class="text-secondary font-semibold">Przed: Brak podparcia, niepewna intonacja</span>
+<span class="text-on-surface-variant font-label-sm text-[12px]">0:28</span>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-lg border border-surface-container-highest">
+<button aria-label="Odtwórz nagranie przed lekcjami" class="w-10 h-10 rounded bg-tertiary text-on-tertiary flex items-center justify-center hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+<div class="flex-1 flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-outline w-1/4 h-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[11px] text-outline">
+<span>0:07</span>
+<span>0:28</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Audio Row: AFTER -->
+<div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface mb-2">
+<span class="text-primary font-semibold">Po: Stabilny, ciepły ton i swobodna góra</span>
+<span class="text-primary font-label-sm text-[12px]">0:32</span>
+</div>
+<div class="flex items-center gap-4 bg-primary-fixed/30 p-3 rounded-lg border border-outline-variant">
+<button aria-label="Odtwórz nagranie po lekcjach" class="w-10 h-10 rounded bg-primary-container text-on-primary flex items-center justify-center hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+<div class="flex-1 flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary w-2/3 h-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[11px] text-primary">
+<span>0:21</span>
+<span>0:32</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Student 2 -->
+<div class="bg-surface rounded-lg p-6 sm:p-8 border border-surface-container-highest shadow-sm">
+<div class="flex items-center justify-between mb-6 pb-4 border-b border-surface-container-highest">
+<div>
+<h3 class="font-headline-sm text-[20px] text-on-surface">Tomasz, 42 lata</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Przygotowanie do występu · Utwór: "Creep"</p>
+</div>
+<span class="px-2.5 py-1 bg-surface-container rounded-full font-label-sm text-[12px] text-primary font-semibold">8 tygodni nauki</span>
+</div>
+<!-- Audio Row: BEFORE -->
+<div class="mb-5">
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface mb-2">
+<span class="text-secondary font-semibold">Przed: Zaciskanie gardła na górnych dźwiękach</span>
+<span class="text-on-surface-variant font-label-sm text-[12px]">0:35</span>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-lg border border-surface-container-highest">
+<button aria-label="Odtwórz nagranie przed lekcjami" class="w-10 h-10 rounded bg-tertiary text-on-tertiary flex items-center justify-center hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+<div class="flex-1 flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-outline w-1/3 h-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[11px] text-outline">
+<span>0:12</span>
+<span>0:35</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Audio Row: AFTER -->
+<div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface mb-2">
+<span class="text-primary font-semibold">Po: Mix voice bez wysiłku i czyste beltingi</span>
+<span class="text-primary font-label-sm text-[12px]">0:40</span>
+</div>
+<div class="flex items-center gap-4 bg-primary-fixed/30 p-3 rounded-lg border border-outline-variant">
+<button aria-label="Odtwórz nagranie po lekcjach" class="w-10 h-10 rounded bg-primary-container text-on-primary flex items-center justify-center hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+<div class="flex-1 flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary w-1/2 h-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-[11px] text-primary">
+<span>0:20</span>
+<span>0:40</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: PRICING TEASER -->
+<section class="py-space-xl bg-surface">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Inwestycja w pasję</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Przejrzyste zasady i pakiety</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Bez długoterminowych umów. Możesz zacząć od jednej lekcji i zdecydować o dalszych krokach.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+<!-- Card 1: Trial -->
+<div class="bg-surface-container-low rounded-lg p-8 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Dla nowych osób</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 mb-2">Lekcja próbna</h3>
+<p class="font-body-md text-[15px] text-on-surface-variant mb-6">Pełna 60-minutowa diagnoza aparatu głosowego, omówienie celów i pierwsze ćwiczenia wokalne.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline-xl text-[44px] text-on-surface font-semibold">110</span>
+<span class="font-body-md text-body-md text-on-surface-variant">zł / 60 min</span>
+</div>
+<ul class="space-y-3 font-body-md text-[15px] text-on-surface border-t border-surface-container-highest pt-6">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Diagnoza skali i rezonatorów</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Indywidualne wskazówki do domu</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Materiały audio z rozgrzewką</span>
+</li>
+</ul>
+</div>
+<a class="mt-8 w-full inline-flex items-center justify-center min-h-[48px] px-space-md bg-surface text-on-surface border border-surface-container-highest hover:bg-surface-container font-label-lg text-label-lg rounded-lg transition-colors text-center" data-path="rezerwacja-lekcji-probnej" href="#">
+            Zarezerwuj próbną
+          </a>
+</div>
+<!-- Card 2: Regular 4 Lessons -->
+<div class="bg-surface-container-low rounded-lg p-8 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Miesiąc regularnej pracy</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 mb-2">Pakiet 4 lekcji</h3>
+<p class="font-body-md text-[15px] text-on-surface-variant mb-6">Optymalny cykl do wypracowania stabilnego oddechu i swobodnej pracy nad 1-2 utworami.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline-xl text-[44px] text-on-surface font-semibold">480</span>
+<span class="font-body-md text-body-md text-on-surface-variant">zł (120 zł / lekcja)</span>
+</div>
+<ul class="space-y-3 font-body-md text-[15px] text-on-surface border-t border-surface-container-highest pt-6">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>4 x 55 minut zajęć solo</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Dostęp do bazy podkładów i nut</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Ważność karnetu: 6 tygodni</span>
+</li>
+</ul>
+</div>
+<a class="mt-8 w-full inline-flex items-center justify-center min-h-[48px] px-space-md bg-surface text-on-surface border border-surface-container-highest hover:bg-surface-container font-label-lg text-label-lg rounded-lg transition-colors text-center" data-path="cennik" href="#">
+            Wybierz pakiet 4
+          </a>
+</div>
+<!-- Card 3: Flagship (Featured) -->
+<div class="bg-surface-container rounded-lg p-8 border-2 border-primary-container shadow-md flex flex-col justify-between relative">
+<div class="absolute -top-3 right-6 bg-primary text-on-primary px-3 py-1 rounded-full font-label-sm text-[11px] tracking-wide uppercase font-bold">
+            Najchętniej wybierany
+          </div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Kompleksowy program</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1 mb-2">Pierwszy Występ</h3>
+<p class="font-body-md text-[15px] text-on-surface-variant mb-6">10 lekcji techniki wokalnej + próba z mikrofonem i przygotowanie do wieczoru na scenie.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline-xl text-[44px] text-primary font-semibold">1 150</span>
+<span class="font-body-md text-body-md text-on-surface-variant">zł (115 zł / lekcja)</span>
+</div>
+<ul class="space-y-3 font-body-md text-[15px] text-on-surface border-t border-surface-container-highest pt-6">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>10 x 55 min + próba mikrofonowa</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Analiza nagrań video i audio</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Gwarantowany slot na koncercie studia</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+<span>Możliwość płatności w 2 ratach</span>
+</li>
+</ul>
+</div>
+<a class="mt-8 w-full inline-flex items-center justify-center min-h-[48px] px-space-md bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg rounded-lg transition-colors text-center shadow-sm" data-path="rezerwacja-lekcji-probnej" href="#">
+            Rozpocznij program
+          </a>
+</div>
+</div>
+<div class="text-center mt-10">
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:underline underline-offset-4 font-semibold" data-path="cennik" href="#">
+<span>Zobacz pełny cennik, regulamin odwoływania i vouchery prezentowe</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 7: O NAUCZYCIELU -->
+<section class="py-space-xl bg-surface-container-low">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden shadow-lg border border-surface-container-highest">
+<img class="w-full h-[480px] object-cover" data-alt="Warm studio photo of voice coach Ewa seated near an upright wooden acoustic piano holding sheet music, smiling gently in warm natural afternoon sunlight filtering through linen curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc_2YIlf8DlE8uJTCYJGMyp0MXs3bLEIpErAZJoJqKOkPvtL4S1BG2ItOldGt5YZGAk6sQ0jgpzP-QZ0y_Qocq6A4O3K6ceYfsmogdVdtPfc84DfhGKse8y6OoX4Nsja7DwKYNNrLlDLaUN7lCweL5IJQSso4yDIhbf5vY2_MJFTcOrFXL_DXztO50sUxxmYTcYRiCcuNC8maLJnjPqBgVgBMn4Uw34-Z3If5nOy4">
+<div class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur p-4 rounded-lg border border-surface-container-highest text-on-surface">
+<span class="font-headline-sm text-[16px] italic block">„Twój głos nie potrzebuje naprawiania. Potrzebuje jedynie przestrzeni, by wybrzmieć swobodnie.”</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 flex flex-col gap-5">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest">O pedagogu prowadzącym</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Cześć, tu Ewa Malinowska.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Wierzę, że każdy głos ma swoje unikalne piękno i każdy dorosły człowiek ma prawo do radości płynącej ze śpiewu — bez wstydu, porównań i szkolnej presji.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Jestem absolwentką wydziału wokalnego oraz certyfikowanym pedagogiem z ponad 12-letnim doświadczeniem w pracy z dorosłymi. W mojej pracy łączę solidną wiedzę o anatomii traktu głosowego z empatią i psychologicznym bezpieczeństwem. Uczę w języku polskim, rosyjskim oraz ukraińskim.
+        </p>
+<div class="grid grid-cols-3 gap-4 pt-4 border-t border-surface-container-highest">
+<div>
+<div class="font-headline-md text-headline-md text-primary font-semibold">12+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Lat doświadczenia</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary font-semibold">450+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Uczniów dorosłych</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary font-semibold">100%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Cierpliwości i ciszy</div>
+</div>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:underline underline-offset-4" data-path="o-nauczycielu" href="#">
+<span>Dowiedz się więcej o moich metodach i wykształceniu</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: FAQ ACCORDION -->
+<section class="py-space-xl bg-surface">
+<div class="max-w-[840px] mx-auto px-6">
+<div class="text-center mb-space-lg">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">Rozwiewamy obawy</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Najczęściej zadawane pytania</h2>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Question 1 -->
+<details class="group bg-surface-container-low rounded-lg border border-surface-container-highest p-5 [&amp;_summary::-webkit-details-marker]:hidden open:border-primary-container transition-colors duration-150">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-headline-sm text-[18px] text-on-surface pr-4">Czy jeśli nigdy nie śpiewałem/am i uważam, że fałszuję, to lekcje mają sens?</h3>
+<span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</summary>
+<div class="pt-4 mt-3 border-t border-surface-container-highest text-on-surface-variant font-body-md text-[16px]">
+            Jak najbardziej! Większość tzw. "fałszowania" to nie brak słuchu, ale brak koordynacji między uchem a mięśniami krtani. Uczymy tej synchronizacji od zera — w łagodny i systematyczny sposób. Ponad 80% naszych uczniów to osoby, które zaczynały od zupełnego zera.
+          </div>
+</details>
+<!-- Question 2 -->
+<details class="group bg-surface-container-low rounded-lg border border-surface-container-highest p-5 [&amp;_summary::-webkit-details-marker]:hidden open:border-primary-container transition-colors duration-150">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-headline-sm text-[18px] text-on-surface pr-4">W jakim wieku można zacząć? Czy nie jest za późno po czterdziestce?</h3>
+<span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</summary>
+<div class="pt-4 mt-3 border-t border-surface-container-highest text-on-surface-variant font-body-md text-[16px]">
+            Nigdy nie jest za późno. Głos jest instrumentem mięśniowym, który można rozwijać i trenować w każdym wieku. Nasi uczniowie mają od 18 do nawet 68 lat. Dorośli często uczą się szybciej, ponieważ potrafią precyzyjniej obserwować swoje ciało i emocje.
+          </div>
+</details>
+<!-- Question 3 -->
+<details class="group bg-surface-container-low rounded-lg border border-surface-container-highest p-5 [&amp;_summary::-webkit-details-marker]:hidden open:border-primary-container transition-colors duration-150">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-headline-sm text-[18px] text-on-surface pr-4">W jakich językach prowadzisz zajęcia?</h3>
+<span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</summary>
+<div class="pt-4 mt-3 border-t border-surface-container-highest text-on-surface-variant font-body-md text-[16px]">
+            Lekcje prowadzimy płynnie po polsku, ukraińsku oraz rosyjsku. Repertuar możemy dobierać również po angielsku, włosku czy francusku, pracując nad prawidłową wymową i artykulacją fonetyczną.
+          </div>
+</details>
+<!-- Question 4 -->
+<details class="group bg-surface-container-low rounded-lg border border-surface-container-highest p-5 [&amp;_summary::-webkit-details-marker]:hidden open:border-primary-container transition-colors duration-150">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-headline-sm text-[18px] text-on-surface pr-4">Jak często powinienem/powinnam przychodzić na zajęcia?</h3>
+<span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</summary>
+<div class="pt-4 mt-3 border-t border-surface-container-highest text-on-surface-variant font-body-md text-[16px]">
+            Dla optymalnych rezultatów zalecamy 1 spotkanie w tygodniu po 55-60 minut. Daje to czas mięśniom na przyswojenie nawyków i odpoczynek. W przypadku przygotowań do konkretnego wydarzenia (np. ślub, egzamin) możemy pracować intensywniej 2 razy w tygodniu.
+          </div>
+</details>
+<!-- Question 5 -->
+<details class="group bg-surface-container-low rounded-lg border border-surface-container-highest p-5 [&amp;_summary::-webkit-details-marker]:hidden open:border-primary-container transition-colors duration-150">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-headline-sm text-[18px] text-on-surface pr-4">Jak wygląda odwołanie lub przełożenie zaplanowanej lekcji?</h3>
+<span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</summary>
+<div class="pt-4 mt-3 border-t border-surface-container-highest text-on-surface-variant font-body-md text-[16px]">
+            Szanujemy Twój i nasz czas. Lekcję można bezpłatnie przełożyć lub odwołać do 24 godzin przed wyznaczonym terminem za pośrednictwem wiadomości SMS / WhatsApp. Wtedy termin przechodzi na inny dzień w ramach ważności karnetu.
+          </div>
+</details>
+</div>
+</div>
+</section>
+<!-- SECTION 9: LOKALIZACJA I DOJAZD -->
+<section class="py-space-xl bg-surface-container">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Location details -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest block mb-2">W samym sercu miasta</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Łatwy dojazd, oaza spokoju</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+              Studio mieści się w cichej, zabytkowej oficynie przy ul. Ruskiej / Kazimierza Wielkiego. Grube mury gwarantują pełną izolację akustyczną od gwaru centrum Wrocławia.
+            </p>
+</div>
+<div class="space-y-4">
+<div class="flex items-start gap-3 bg-surface p-4 rounded-lg border border-surface-container-highest">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">tram</span>
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface">Komunikacja miejska</h4>
+<p class="font-body-md text-[14px] leading-snug text-on-surface-variant">3 minuty pieszo od przystanków "Rynek" oraz "Zamkowa" (linie tramwajowe: 3, 6, 7, 10, 14, 20).</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface p-4 rounded-lg border border-surface-container-highest">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">local_parking</span>
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface">Parking samochodowy</h4>
+<p class="font-body-md text-[14px] leading-snug text-on-surface-variant">Parking podziemny pod Narodowym Forum Muzyki (NFM) w odległości 4 minut spacerem.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface p-4 rounded-lg border border-surface-container-highest">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">key</span>
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface">Dyskrecja i domofon</h4>
+<p class="font-body-md text-[14px] leading-snug text-on-surface-variant">Wejście przez bramę z domofonem, winda na II piętro, kameralna poczekalnia z ciepłą herbatą.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Map Placeholder -->
+<div class="lg:col-span-7">
+<div class="w-full h-[420px] rounded-xl overflow-hidden shadow-md border border-surface-container-highest relative bg-cover bg-center flex items-end p-6" data-location="Rynek, Wroclaw, Poland" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKvgV6vWf2yydrfKAqakHgNiugiRdwhi_lGfEHhjpHbjIbZ1232jL-0giz2GEc7Hx3GIF6B-etOozE6dbj2kcKXvR3_cmA1Ss8sU8dJ4AXoTf717v7j7WLIx6q1gzV2Rh4YmEnmvcvSNp9Q0NOr2cMhiLci0mqXQIKZh_ipC36n7mOkwjJNAdzoyUFxtLqOrY8yB5UN0JQyzxwxHrGvOBhmSAcpoTALQD0NTwf-iU')">
+<div class="bg-surface/95 backdrop-blur p-4 rounded-lg border border-surface-container-highest shadow-sm max-w-sm">
+<div class="flex items-center gap-2 text-primary font-bold font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Soft Noize Studio</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant leading-relaxed">
+                ul. Ruska 46 (przy Kazimierza Wielkiego), 50-079 Wrocław.<br>
+                Otwarte: Pon – Sob 10:00 – 20:30
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 10: FINAL CTA BANNER -->
+<section class="py-space-xl lg:py-24 bg-primary text-on-primary">
+<div class="max-w-[900px] mx-auto px-6 text-center flex flex-col items-center">
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-[12px] uppercase tracking-wider mb-4 border border-outline-variant/30">
+        Zacznij bez obaw
+      </span>
+<h2 class="font-headline-xl text-headline-xl text-on-primary mb-6">
+        Daj swojemu głosowi szansę <span class="italic font-normal text-secondary-fixed">brzmieć z lekkością</span>.
+      </h2>
+<p class="font-body-lg text-body-lg text-primary-fixed max-w-2xl mb-8">
+        Pierwsza lekcja to bezstresowe spotkanie przy kawie i instrumencie. Przekonaj się, jak wiele swobody kryje się w Twoim naturalnym oddechu.
+      </p>
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full justify-center">
+<a class="w-full sm:w-auto inline-flex items-center justify-center min-h-[50px] px-8 bg-surface text-primary font-label-lg text-label-lg rounded-lg hover:bg-surface-container shadow-md transition-colors text-center" data-path="rezerwacja-lekcji-probnej" href="#">
+          Zarezerwuj lekcję próbną online
+        </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center min-h-[50px] px-6 bg-transparent text-on-primary border border-outline-variant/50 hover:bg-primary-container font-label-lg text-label-lg rounded-lg transition-colors gap-2" href="tel:+48718902311">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>+48 71 890 23 11</span>
+</a>
+</div>
+<div class="flex items-center justify-center gap-6 mt-8 font-label-sm text-[13px] text-primary-fixed/80">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Odpisujemy na WhatsApp w 15 min</span>
+</span>
+<span class="hidden sm:inline">·</span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">event_available</span>
+<span>Dostępne wolne terminy w tym tygodniu</span>
+</span>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container border-t border-surface-container-highest text-on-surface"><div class="max-w-[1200px] mx-auto px-6 py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm text-primary">Soft Noize</span></div><p class="font-body-md text-body-md text-on-surface-variant">Kameralne studio wokalne i solfeżu we Wrocławiu. Spokojna, profesjonalna przestrzeń do odkrywania własnego głosu dla dorosłych i młodzieży.</p><div class="flex items-start gap-2 pt-2 text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[20px] text-secondary">location_on</span><span>ul. Ruska / Kazimierza Wielkiego,<br>50-079 Wrocław</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-highest pb-2">Oferta i lekcje</h3><ul class="flex flex-col gap-2.5 font-label-md text-label-md"><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="rezerwacja-lekcji-probnej" href="#">Lekcja próbna</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="emisja-i-ustawienie-glosu" href="#">Emisja głosu</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="glos-mieszany-mix" href="#">Mix &amp; Belt</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="solfez-i-ksztalcenie-sluchu" href="#">Solfeż</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="pierwszy-wystep" href="#">Przygotowanie do występów</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-highest pb-2">Kontakt &amp; Rezerwacja</h3><div class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">call</span><span class="font-semibold text-on-surface">+48 71 890 23 11</span></div><div class="flex items-center gap-3 pt-1"><span class="px-2 py-0.5 rounded-lg bg-surface font-label-sm text-label-sm text-on-surface border border-surface-container-highest">WhatsApp</span><span class="px-2 py-0.5 rounded-lg bg-surface font-label-sm text-label-sm text-on-surface border border-surface-container-highest">Telegram</span></div><div class="flex items-center gap-2 pt-1"><span class="material-symbols-outlined text-[18px] text-secondary">mail</span><span>studio@softnoize.pl</span></div><div class="flex items-start gap-2 pt-2 border-t border-surface-container-highest text-sm"><span class="material-symbols-outlined text-[18px] text-outline">schedule</span><span>Pon – Sob: 10:00 – 20:30<br>Niedziela: nieczynne</span></div></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-highest pb-2">Social media &amp; Przydatne</h3><ul class="flex flex-col gap-2 font-label-md text-label-md"><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span>Instagram</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-[18px]">smart_display</span>YouTube</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-[18px]">play_circle</span>TikTok</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#"><span class="material-symbols-outlined text-[18px]">star</span>Opinie w Google</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors text-xs" data-path="polityka-prywatnosci" href="#">Polityka prywatności</a></li><li class="h-[48px] flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors text-xs" data-path="regulamin-studia" href="#">Regulamin studia</a></li></ul></div></div><div class="border-t border-surface-container-highest bg-surface-container-high py-space-md"><div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left"><p class="font-label-sm text-label-sm text-on-surface-variant">© 2025 Soft Noize Studio Wokalne Wrocław. Wszelkie prawa zastrzeżone.</p><p class="font-label-sm text-label-sm text-on-surface-variant">Strona dostępna w językach: <span class="font-semibold text-on-surface">Polski</span>, <span class="font-semibold text-on-surface">Русский</span>, <span class="font-semibold text-on-surface">Українська</span>.</p></div></div></footer>
+
+</body></html>
