@@ -1,0 +1,21 @@
+# Netlify redirects (mdreadme/03). First match wins, so order matters.
+# Kept here rather than in netlify.toml: Netlify applies _redirects first, and Nuxt
+# would otherwise add its own "/* /404.html 404" that hides the localized 404 pages.
+
+# www -> bare domain (domain to be confirmed, see mdreadme/09)
+https://www.softnoize.pl/*  https://softnoize.pl/:splat  301!
+
+# Polish has no prefix
+/pl      /          301!
+/pl/*    /:splat    301!
+
+# Ukrainian lives under /ua; /uk (ISO language code) redirects there
+/uk      /ua        301!
+/uk/*    /ua/:splat 301!
+
+/sitemap.xml  /sitemap_index.xml  301
+
+# Localized 404 pages (only when no file matches)
+/ru/*    /ru/404    404
+/ua/*    /ua/404    404
+/*       /404       404

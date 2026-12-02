@@ -28,25 +28,18 @@ function validate() {
   return Object.keys(errors).length === 0
 }
 
-async function submit() {
+async function submit(e: Event) {
   if (!validate()) {
     nextTick(() => document.querySelector<HTMLElement>(`[aria-invalid="true"]`)?.focus())
     return
   }
   status.value = 'sending'
-  const body = new URLSearchParams({
-    'form-name': props.formName,
-    'bot-field': fields.botField,
-    'name': fields.name,
-    'contact': fields.contact,
-    'language': fields.language,
-    'message': fields.message,
-    'consent': fields.consent ? 'yes' : 'no',
-    'page_language': locale.value,
-    'page': route.path,
-    'source': props.source,
-    'utm': utmSummary(),
-  })
+  // Send every field the form contains (including slot fields such as voucher_product)
+  const data = new FormData(e.target as HTMLFormElement)
+  data.set('form-name', props.formName)
+  data.set('consent', fields.consent ? 'yes' : 'no')
+  data.set('utm', utmSummary())
+  const body = new URLSearchParams(data as unknown as Record<string, string>)
   try {
     const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
     if (!res.ok) throw new Error(String(res.status))
@@ -101,7 +94,7 @@ async function submit() {
         <label :for="id('language')" class="field-label">{{ t('form.language') }}</label>
         <select :id="id('language')" v-model="fields.language" name="language" class="field">
           <option value="pl">{{ t('form.langPl') }}</option>
-          <option value="uk">{{ t('form.langUk') }}</option>
+          <option value="ua">{{ t('form.langUk') }}</option>
           <option value="ru">{{ t('form.langRu') }}</option>
         </select>
       </div>

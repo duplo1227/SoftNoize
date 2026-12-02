@@ -6,8 +6,8 @@ import { studio } from './app/config/studio'
 const i18nPages = Object.fromEntries(
   Object.values(PAGES).map(p => [p.route, { ...p.paths }]),
 )
-// Localized 404 pages: /404, /ru/404, /uk/404 (served with status 404 by netlify.toml)
-i18nPages['not-found'] = { pl: '/404', ru: '/404', uk: '/404' }
+// Localized 404 pages: /404, /ru/404, /ua/404 (served with status 404 via public/_redirects)
+i18nPages['not-found'] = { pl: '/404', ru: '/404', ua: '/404' }
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
@@ -48,7 +48,8 @@ export default defineNuxtConfig({
     locales: [
       { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json' },
       { code: 'ru', language: 'ru', name: 'Русский', file: 'ru.json' },
-      { code: 'uk', language: 'uk-UA', name: 'Українська', file: 'uk.json' },
+      // Locale code (URL prefix, switcher label) is 'ua'; the language tag stays ISO 'uk-UA' for hreflang/<html lang>
+      { code: 'ua', language: 'uk-UA', name: 'Українська', file: 'ua.json' },
     ],
     detectBrowserLanguage: false,
     customRoutes: 'config',
@@ -86,7 +87,7 @@ export default defineNuxtConfig({
       ...LOCALES.map(l => pagePath('reviews', l)),
       ...LOCALES.map(l => pagePath('blog', l)),
       ...LOCALES.map(l => `${pagePath('blog', l)}/**`),
-      '/404', '/ru/404', '/uk/404',
+      '/404', '/ru/404', '/ua/404',
     ],
   },
 
@@ -115,8 +116,15 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
+      // /wokal.html instead of /wokal/index.html: Netlify then serves /wokal and
+      // 301-redirects /wokal/ to it (no trailing slashes, see mdreadme/02)
+      autoSubfolderIndex: false,
       crawlLinks: true,
-      routes: ['/', '/ru', '/uk', '/404', '/ru/404', '/uk/404'],
+      routes: [
+        '/', '/ru', '/ua', '/404', '/ru/404', '/ua/404',
+        // child sitemaps are not discovered by the crawler once pages are flat .html files
+        '/sitemap_index.xml', '/__sitemap__/pl-PL.xml', '/__sitemap__/ru.xml', '/__sitemap__/uk-UA.xml',
+      ],
       failOnError: true,
     },
   },

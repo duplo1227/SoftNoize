@@ -5,7 +5,7 @@ import type { Locale } from '~/config/routes'
 
 const { t, locale } = useI18n()
 const loc = locale.value as Locale
-const collection = `blog_${loc}` as 'blog_pl' | 'blog_ru' | 'blog_uk'
+const collection = `blog_${loc}` as 'blog_pl' | 'blog_ru' | 'blog_ua'
 
 const { data: articles } = await useAsyncData(`blog-${loc}`, () =>
   queryCollection(collection).where('draft', '=', false).order('date', 'DESC').all(),

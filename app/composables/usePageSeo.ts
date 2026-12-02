@@ -26,8 +26,6 @@ export function usePageSeo(input: SeoInput) {
   const link = usePageLink()
   const route = useRoute()
 
-  useState<PageId>('pageType').value = input.pageId
-
   const title = teacherText(input.title)
   const noindex = input.noindex || NOINDEX_PAGES.includes(input.pageId)
 
@@ -37,7 +35,7 @@ export function usePageSeo(input: SeoInput) {
     ogTitle: title,
     ogDescription: input.description,
     ogType: 'website',
-    ogImage: '/og-image.png',
+    ogImage: { url: '/og-image.png', width: 1200, height: 630, alt: 'Soft Noize' },
     twitterCard: 'summary_large_image',
     robots: noindex ? 'noindex, follow' : 'index, follow',
   })

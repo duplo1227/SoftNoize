@@ -1,23 +1,25 @@
 <script setup lang="ts">
-// Once per session: on a PL page, if the browser prefers ru/uk, offer the same page in that language.
+// Once per session: on a PL page, if the browser prefers Russian or Ukrainian, offer the same page in that language.
 // No automatic redirect (see 03).
 import ru from '~~/i18n/locales/ru.json'
-import uk from '~~/i18n/locales/uk.json'
+import ua from '~~/i18n/locales/ua.json'
 
-const messages = { ru: ru.langBanner, uk: uk.langBanner }
+const messages = { ru: ru.langBanner, ua: ua.langBanner }
 const KEY = 'sn-lang-banner-dismissed'
 
 const { locale } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
 const route = useRoute()
-const target = ref<'ru' | 'uk' | null>(null)
+const target = ref<'ru' | 'ua' | null>(null)
 
 onMounted(() => {
   if (locale.value !== 'pl' || sessionStorage.getItem(KEY)) return
   for (const l of navigator.languages || [navigator.language]) {
     const code = l.toLowerCase().slice(0, 2)
     if (code === 'pl') return
-    if (code === 'uk' || code === 'ru') { target.value = code; return }
+    // browsers report Ukrainian as ISO 'uk'; the site locale is 'ua'
+    if (code === 'uk') { target.value = 'ua'; return }
+    if (code === 'ru') { target.value = 'ru'; return }
   }
 })
 

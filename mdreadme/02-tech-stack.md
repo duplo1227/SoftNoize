@@ -38,7 +38,7 @@ Every page and every schema block reads from it. Copy and prices do not depend o
 Configure `@nuxtjs/i18n` as follows:
 
 - strategy `prefix_except_default`, `defaultLocale: 'pl'`;
-- locales `pl`, `ru`, `uk`, with `language` set to `pl-PL`, `ru` and `uk-UA`;
+- locales `pl`, `ru`, `ua`, with `language` set to `pl-PL`, `ru` and `uk-UA` (the `ua` locale code is what visitors see in URLs and the switcher; `language` keeps the ISO tag for hreflang);
 - different slugs per language via `customRoutes: 'config'`, following the map in `03-sitemap-routing-i18n.md`.
 
 Browser-language redirect is disabled (`detectBrowserLanguage: false`). Instead, a subtle once-per-session banner offers the same page in the visitor's language. The language switcher links to the equivalent page, not the home page. hreflang and canonical come from `useLocaleHead`; make sure `x-default` points to Polish. Details are in `03`.

@@ -2,27 +2,27 @@
 
 ## Principles
 
-Polish lives at the root with no prefix, Russian under `/ru`, Ukrainian under `/uk`. PL slugs are Polish words without diacritics. RU and UK slugs are Latin transliterations, because Cyrillic URLs turn into `%D0%B2...` when copied. Every page exists in all three languages. In code, each page has an internal ID (the "page id" column), and per-language slugs are mapped to it through `customRoutes: 'config'`.
+Polish lives at the root with no prefix, Russian under `/ru`, Ukrainian under `/ua` (locale code `ua`; the hreflang/HTML language tag stays the ISO code `uk`/`uk-UA`). PL slugs are Polish words without diacritics. RU and UK slugs are Latin transliterations, because Cyrillic URLs turn into `%D0%B2...` when copied. Every page exists in all three languages. In code, each page has an internal ID (the "page id" column), and per-language slugs are mapped to it through `customRoutes: 'config'`.
 
 ## Pages
 
 | page id | Page | PL | RU | UK |
 |---|---|---|---|---|
-| home | Home | `/` | `/ru` | `/uk` |
-| vocal | Vocal lessons | `/wokal` | `/ru/vokal` | `/uk/vokal` |
-| mix | Mix voice | `/spiew-mikstem` | `/ru/vokal-mikst` | `/uk/vokal-mikst` |
-| voice | Voice placement / tension | `/emisja-glosu` | `/ru/postanovka-golosa` | `/uk/postanovka-golosu` |
-| solfege | Solfège and theory | `/solfez` | `/ru/solfedzhio` | `/uk/solfedzhio` |
-| prices | Prices | `/cennik` | `/ru/ceny` | `/uk/tsiny` |
-| trial | Free trial lesson | `/lekcja-probna` | `/ru/probnyy-urok` | `/uk/probnyi-urok` |
-| stage | First performance | `/pierwszy-wystep` | `/ru/pervoe-vystuplenie` | `/uk/pershyi-vystup` |
-| voucher | Gift voucher | `/voucher` | `/ru/sertifikat` | `/uk/sertyfikat` |
-| about | About the teacher | `/o-mnie` | `/ru/o-pedagoge` | `/uk/pro-pedahoha` |
-| reviews | Reviews | `/opinie` | `/ru/otzyvy` | `/uk/vidhuky` |
-| contact | Contact | `/kontakt` | `/ru/kontakty` | `/uk/kontakty` |
-| blog | Blog hub | `/blog` | `/ru/blog` | `/uk/blog` |
-| terms | Terms (Regulamin) | `/regulamin` | `/ru/pravila` | `/uk/pravyla` |
-| privacy | Privacy policy | `/polityka-prywatnosci` | `/ru/konfidencialnost` | `/uk/konfidentsiinist` |
+| home | Home | `/` | `/ru` | `/ua` |
+| vocal | Vocal lessons | `/wokal` | `/ru/vokal` | `/ua/vokal` |
+| mix | Mix voice | `/spiew-mikstem` | `/ru/vokal-mikst` | `/ua/vokal-mikst` |
+| voice | Voice placement / tension | `/emisja-glosu` | `/ru/postanovka-golosa` | `/ua/postanovka-golosu` |
+| solfege | Solfège and theory | `/solfez` | `/ru/solfedzhio` | `/ua/solfedzhio` |
+| prices | Prices | `/cennik` | `/ru/ceny` | `/ua/tsiny` |
+| trial | Free trial lesson | `/lekcja-probna` | `/ru/probnyy-urok` | `/ua/probnyi-urok` |
+| stage | First performance | `/pierwszy-wystep` | `/ru/pervoe-vystuplenie` | `/ua/pershyi-vystup` |
+| voucher | Gift voucher | `/voucher` | `/ru/sertifikat` | `/ua/sertyfikat` |
+| about | About the teacher | `/o-mnie` | `/ru/o-pedagoge` | `/ua/pro-pedahoha` |
+| reviews | Reviews | `/opinie` | `/ru/otzyvy` | `/ua/vidhuky` |
+| contact | Contact | `/kontakt` | `/ru/kontakty` | `/ua/kontakty` |
+| blog | Blog hub | `/blog` | `/ru/blog` | `/ua/blog` |
+| terms | Terms (Regulamin) | `/regulamin` | `/ru/pravila` | `/ua/pravyla` |
+| privacy | Privacy policy | `/polityka-prywatnosci` | `/ru/konfidencialnost` | `/ua/konfidentsiinist` |
 
 ## Blog articles
 
@@ -30,12 +30,12 @@ The blog uses a dynamic route `blog/[slug]`. Slugs differ per language, and tran
 
 | translationKey | PL | RU | UK |
 |---|---|---|---|
-| throat-tension | `/blog/spiecie-w-gardle-przy-spiewaniu` | `/ru/blog/zazhim-v-gorle-pri-penii` | `/uk/blog/zatysk-u-horli-pid-chas-spivu` |
-| what-is-mix | `/blog/co-to-jest-mikst` | `/ru/blog/chto-takoe-mikst` | `/uk/blog/shcho-take-mikst` |
-| karaoke-songs | `/blog/co-zaspiewac-w-karaoke` | `/ru/blog/chto-spet-v-karaoke` | `/uk/blog/shcho-zaspivaty-v-karaoke` |
-| stage-fright | `/blog/jak-pokonac-treme` | `/ru/blog/kak-poborot-strakh-sceny` | `/uk/blog/yak-podolaty-strakh-stseny` |
-| can-anyone-sing | `/blog/czy-kazdy-moze-spiewac` | `/ru/blog/mozhno-li-nauchitsya-pet` | `/uk/blog/chy-mozhna-navchytysia-spivaty` |
-| voice-warmup | `/blog/rozgrzewka-glosu` | `/ru/blog/raspevka-pered-peniem` | `/uk/blog/rozspivka-pered-spivom` |
+| throat-tension | `/blog/spiecie-w-gardle-przy-spiewaniu` | `/ru/blog/zazhim-v-gorle-pri-penii` | `/ua/blog/zatysk-u-horli-pid-chas-spivu` |
+| what-is-mix | `/blog/co-to-jest-mikst` | `/ru/blog/chto-takoe-mikst` | `/ua/blog/shcho-take-mikst` |
+| karaoke-songs | `/blog/co-zaspiewac-w-karaoke` | `/ru/blog/chto-spet-v-karaoke` | `/ua/blog/shcho-zaspivaty-v-karaoke` |
+| stage-fright | `/blog/jak-pokonac-treme` | `/ru/blog/kak-poborot-strakh-sceny` | `/ua/blog/yak-podolaty-strakh-stseny` |
+| can-anyone-sing | `/blog/czy-kazdy-moze-spiewac` | `/ru/blog/mozhno-li-nauchitsya-pet` | `/ua/blog/chy-mozhna-navchytysia-spivaty` |
+| voice-warmup | `/blog/rozgrzewka-glosu` | `/ru/blog/raspevka-pered-peniem` | `/ua/blog/rozspivka-pered-spivom` |
 
 Article texts are not written yet. Build the article template and the blog hub:
 
@@ -47,7 +47,7 @@ The related service page for each article is listed in `04`.
 
 ## Possible later page
 
-If it is confirmed that the teacher teaches children, add a `kids` page at `/lekcje-spiewu-dla-dzieci`, `/ru/uroki-vokala-dlya-detey` and `/uk/uroky-vokalu-dlya-ditey`. The "dzieci" keywords currently sit on the home page and would move there. Do not create this page now.
+If it is confirmed that the teacher teaches children, add a `kids` page at `/lekcje-spiewu-dla-dzieci`, `/ru/uroki-vokala-dlya-detey` and `/ua/uroky-vokalu-dlya-ditey`. The "dzieci" keywords currently sit on the home page and would move there. Do not create this page now.
 
 ## Navigation
 
@@ -110,5 +110,5 @@ There is no automatic redirect by browser language, because it breaks indexing a
 
 - A URL with a trailing slash redirects to the same URL without it.
 - `/pl` and `/pl/*` redirect to the root without a prefix.
-- `/ua` and `/ua/*` redirect to `/uk` and `/uk/*`, for people who type the country code.
+- `/uk` and `/uk/*` redirect to `/ua` and `/ua/*`, for people who type the ISO language code.
 - `www` redirects to the bare domain (or the other way round, but consistently).

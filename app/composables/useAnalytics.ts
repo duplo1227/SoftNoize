@@ -23,13 +23,15 @@ const UTM_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', '
  */
 export function useAnalytics() {
   const { locale } = useI18n()
-  const pageType = useState<string>('pageType', () => 'unknown')
+  const pageId = useCurrentPageId()
+  const gtmId = useRuntimeConfig().public.gtmId
 
   function track(name: EventName, params: Record<string, unknown> = {}) {
     if (import.meta.server) return
-    const payload = { language: locale.value as Locale, page_type: pageType.value, ...params }
+    const payload = { language: locale.value as Locale, page_type: pageId.value ?? 'other', ...params }
     window.dataLayer = window.dataLayer || []
-    if (window.gtag) window.gtag('event', name, payload)
+    // GTM triggers listen for {event: ...} objects; plain gtag needs gtag('event', ...)
+    if (!gtmId && window.gtag) window.gtag('event', name, payload)
     else window.dataLayer.push({ event: name, ...payload })
   }
 

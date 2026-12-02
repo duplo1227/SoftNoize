@@ -24,7 +24,7 @@ This folder contains everything an AI coding agent (or a developer) needs to bui
 
 **Buttons.** Bold bracketed text such as **[Zapisz się na darmową lekcję próbną]** is a CTA button. All "trial lesson" CTAs link to the trial lesson page in the current language; on the trial lesson page itself they scroll to the booking calendar. "Buy voucher" buttons start the voucher checkout (see `02`, payments). Plain bracketed messenger links (WhatsApp, Telegram, Viber) open the chat links from the data file.
 
-**Languages.** Polish is the default language (site root); Russian and Ukrainian are full versions of every page. There is no English version. The Ukrainian locale code is `uk`, not `ua`.
+**Languages.** Polish is the default language (site root); Russian and Ukrainian are full versions of every page. There is no English version. The Ukrainian locale code is `ua` (URLs `/ua/...`, switcher label "UA"), decided by Max on 2 December 2026 because that is what people use. The hreflang and `<html lang>` tag stays the ISO language code `uk-UA`, because search engines only understand that one.
 
 **Code style.** Strict TypeScript, Composition API with `<script setup lang="ts">`, Tailwind utilities instead of custom CSS wherever possible. Code comments in English. Keep the project README short and practical.
 

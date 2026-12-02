@@ -11,7 +11,7 @@ Rules:
 - The H1 here overrides any H1 in the copy files.
 - Items marked *(drafted)* were not in the keyword sheet and were written for this document; they follow the same pattern and may be adjusted.
 
-## home — `/`, `/ru`, `/uk`
+## home — `/`, `/ru`, `/ua`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Keywords UK: уроки вокалу вроцлав, уроки співу вр�
 
 Internal links from home: all four service pages, prices, first performance, voucher, reviews. Link to `/wokal` with the anchor "lekcje wokalu" (not "lekcje śpiewu") so Google keeps the two pages apart.
 
-## vocal — `/wokal`, `/ru/vokal`, `/uk/vokal`
+## vocal — `/wokal`, `/ru/vokal`, `/ua/vokal`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Keywords RU: вокал вроцлав, эстрадный вокал вроцл
 
 Keywords UK: вокал вроцлав, естрадний вокал вроцлав, вокал для дорослих вроцлав, оперний вокал вроцлав, академічний вокал вроцлав, вокал для початківців вроцлав, навчання вокалу вроцлав.
 
-## mix — `/spiew-mikstem`, `/ru/vokal-mikst`, `/uk/vokal-mikst`
+## mix — `/spiew-mikstem`, `/ru/vokal-mikst`, `/ua/vokal-mikst`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -65,7 +65,7 @@ Keywords UK: мікст вокал вроцлав, як співати мікс�
 
 This is the strongest page for social traffic: videos about mix voice should link here.
 
-## voice — `/emisja-glosu`, `/ru/postanovka-golosa`, `/uk/postanovka-golosu`
+## voice — `/emisja-glosu`, `/ru/postanovka-golosa`, `/ua/postanovka-golosu`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Keywords UK: постановка голосу вроцлав, затиски в
 
 Note: "szkolenie / kurs emisji głosu" partly attracts people looking for speaking-voice training (teachers, presenters). The page focuses on singing. Whether to add a speaking-voice block is an open question (see `09`).
 
-## solfege — `/solfez`, `/ru/solfedzhio`, `/uk/solfedzhio`
+## solfege — `/solfez`, `/ru/solfedzhio`, `/ua/solfedzhio`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Keywords RU: сольфеджио вроцлав, сольфеджио для в
 
 Keywords UK: сольфеджіо вроцлав, сольфеджіо для дорослих вроцлав, нотна грамота для дорослих вроцлав, розвиток слуху, як навчитися читати ноти, почуття ритму.
 
-## prices — `/cennik`, `/ru/ceny`, `/uk/tsiny`
+## prices — `/cennik`, `/ru/ceny`, `/ua/tsiny`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -121,7 +121,7 @@ Keywords UK: уроки вокалу ціна вроцлав, скільки к�
 
 All prices on this page come from the data file, not from the copy.
 
-## trial — `/lekcja-probna`, `/ru/probnyy-urok`, `/uk/probnyi-urok`
+## trial — `/lekcja-probna`, `/ru/probnyy-urok`, `/ua/probnyi-urok`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Keywords UK: пробний урок вокалу вроцлав, перший �
 
 This is the main paid-ad landing page and uses the landing layout.
 
-## stage — `/pierwszy-wystep`, `/ru/pervoe-vystuplenie`, `/uk/pershyi-vystup`
+## stage — `/pierwszy-wystep`, `/ru/pervoe-vystuplenie`, `/ua/pershyi-vystup`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -151,7 +151,7 @@ Keywords RU: выступление в караоке вроцлав, страх
 
 Keywords UK: виступ у караоке вроцлав, страх сцени, як подолати страх сцени, як співати в караоке, хвилювання перед виступом.
 
-## voucher — `/voucher`, `/ru/sertifikat`, `/uk/sertyfikat`
+## voucher — `/voucher`, `/ru/sertifikat`, `/ua/sertyfikat`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -169,7 +169,7 @@ Keywords RU: подарочный сертификат на уроки вока�
 
 Keywords UK: подарунковий сертифікат на уроки вокалу вроцлав, сертифікат на урок вокалу вроцлав, що подарувати у вроцлаві, подарунок на день народження вроцлав.
 
-## about — `/o-mnie`, `/ru/o-pedagoge`, `/uk/pro-pedahoha`
+## about — `/o-mnie`, `/ru/o-pedagoge`, `/ua/pro-pedahoha`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Keywords UK: викладач вокалу вроцлав, педагог з в�
 
 The teacher's gender is not confirmed, so the RU/UK title wording ("педагог", "викладач") is kept neutral on purpose. The RU/UK copy on this page uses masculine past-tense forms, which must be checked against the real teacher (see `09`).
 
-## reviews — `/opinie`, `/ru/otzyvy`, `/uk/vidhuky`
+## reviews — `/opinie`, `/ru/otzyvy`, `/ua/vidhuky`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -203,7 +203,7 @@ Keywords UK: уроки вокалу вроцлав відгуки, виклад
 
 Do not launch this page until there are about 10 real reviews. Until then, set it to `noindex` and keep it out of navigation, with the reviews block shown on the home page instead. AggregateRating schema is allowed only from real reviews shown on the site.
 
-## contact — `/kontakt`, `/ru/kontakty`, `/uk/kontakty`
+## contact — `/kontakt`, `/ru/kontakty`, `/ua/kontakty`
 
 | | PL | RU | UK |
 |---|---|---|---|
@@ -213,7 +213,7 @@ Do not launch this page until there are about 10 real reviews. Until then, set i
 
 Keywords: soft noize, soft noize wrocław, soft noize kontakt (and the RU/UK equivalents). The name, address and phone (NAP) must match the Google Business Profile word for word.
 
-## blog hub — `/blog`, `/ru/blog`, `/uk/blog` *(drafted)*
+## blog hub — `/blog`, `/ru/blog`, `/ua/blog` *(drafted)*
 
 | | PL | RU | UK |
 |---|---|---|---|

@@ -7,7 +7,7 @@ const { t } = useI18n()
 const link = usePageLink()
 const route = useRoute()
 const { track } = useAnalytics()
-const pageType = useState<PageId>('pageType')
+const pageId = useCurrentPageId()
 
 const lessonPages: PageId[] = ['vocal', 'mix', 'voice', 'solfege']
 // Blog appears only once articles exist (see 03).
@@ -18,8 +18,8 @@ const menuOpen = ref(false)
 const lessonsOpen = ref(false)
 watch(() => route.fullPath, () => { menuOpen.value = false; lessonsOpen.value = false })
 
-const isActive = (id: PageId) => pageType.value === id
-const lessonsActive = computed(() => lessonPages.includes(pageType.value))
+const isActive = (id: PageId) => pageId.value === id
+const lessonsActive = computed(() => !!pageId.value && lessonPages.includes(pageId.value))
 
 function trialClick(location: string) {
   track('cta_click', { cta_location: location })
@@ -27,6 +27,11 @@ function trialClick(location: string) {
 
 function onDropdownKey(e: KeyboardEvent) {
   if (e.key === 'Escape') lessonsOpen.value = false
+}
+// Close when keyboard focus leaves the dropdown
+function onDropdownFocusOut(e: FocusEvent) {
+  const box = e.currentTarget as HTMLElement
+  if (!box.contains(e.relatedTarget as Node | null)) lessonsOpen.value = false
 }
 </script>
 
@@ -38,7 +43,7 @@ function onDropdownKey(e: KeyboardEvent) {
       <!-- Desktop navigation -->
       <nav v-if="!props.minimal" :aria-label="t('a11y.mainNav')" class="hidden items-center gap-6 xl:flex">
         <NuxtLink :to="link('home')" class="nav-link" :class="{ 'nav-active': isActive('home') }">{{ t('nav.home') }}</NuxtLink>
-        <div class="relative" @mouseenter="lessonsOpen = true" @mouseleave="lessonsOpen = false" @keydown="onDropdownKey">
+        <div class="relative" @mouseenter="lessonsOpen = true" @mouseleave="lessonsOpen = false" @keydown="onDropdownKey" @focusout="onDropdownFocusOut">
           <button
             type="button"
             class="nav-link flex items-center gap-1"

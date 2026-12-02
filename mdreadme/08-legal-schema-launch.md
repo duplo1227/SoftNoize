@@ -67,7 +67,7 @@ The events are listed in `02`. Make sure every event carries `language` and `pag
 3. hreflang (pl, ru, uk, x-default → pl) and a self-referencing canonical are on every page; verify them in the built HTML.
 4. `sitemap.xml` contains all three languages with alternates; `/blog` and `/opinie` are excluded while they are `noindex`.
 5. `robots.txt` allows search engines and AI crawlers and links to the sitemap.
-6. Trailing-slash, `/pl`, `/ua` and www redirects work (see `03`).
+6. Trailing-slash, `/pl`, `/uk` and www redirects work (see `03`).
 7. The language switcher keeps the current page and the UTM parameters.
 8. Prices render from the data file everywhere, and changing one value updates every page and language.
 9. Every placeholder in brackets is visible and listed in a `TODO.md` report you generate at the end.

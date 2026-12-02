@@ -33,7 +33,8 @@ export interface Teacher {
   /** First name used in the About H1; null until confirmed. */
   firstName: string | null
   gender: 'female' | 'male' | null
-  languages: Locale[]
+  /** ISO 639-1 teaching languages (schema.org knowsLanguage): uk = Ukrainian */
+  languages: Array<'pl' | 'uk' | 'ru'>
   languagesConfirmed: boolean
   photo: string | null
 }
@@ -109,7 +110,7 @@ export const studio = {
 export const messengersByLocale: Record<Locale, Array<keyof typeof studio.messengers>> = {
   pl: ['whatsapp', 'telegram'],
   ru: ['whatsapp', 'telegram'],
-  uk: ['whatsapp', 'telegram', 'viber'],
+  ua: ['whatsapp', 'telegram', 'viber'],
 }
 
 /** Whether the voucher checkout (Stripe) is live. If false, the voucher page falls back to order-by-form. */

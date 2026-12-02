@@ -5,7 +5,7 @@ const props = defineProps<{ label: string, action: 'trial' | 'scroll' | 'voucher
 
 const link = usePageLink()
 const { track } = useAnalytics()
-const pageType = useState<string>('pageType')
+const pageId = useCurrentPageId()
 
 const to = computed(() => {
   if (props.action === 'scroll') return '#booking'
@@ -14,13 +14,17 @@ const to = computed(() => {
 })
 
 function onClick() {
-  track('cta_click', { cta_location: `${pageType.value}_content`, cta_action: props.action })
+  track('cta_click', { cta_location: `${pageId.value}_content`, cta_action: props.action })
 }
 </script>
 
 <template>
-  <NuxtLink v-if="props.action !== 'submit'" :to="to" class="btn-primary" @click="onClick">
+  <!-- In-page targets use a plain anchor: the router ignores hash-only links on the same page -->
+  <a v-if="props.action === 'scroll' || props.action === 'voucher'" :href="to" class="btn-primary" @click="onClick">
     {{ props.label }}
-    <Icon v-if="props.action === 'scroll'" name="material-symbols:arrow-downward-rounded" class="h-5 w-5" aria-hidden="true" />
+    <Icon name="material-symbols:arrow-downward-rounded" class="h-5 w-5" aria-hidden="true" />
+  </a>
+  <NuxtLink v-else-if="props.action !== 'submit'" :to="to" class="btn-primary" @click="onClick">
+    {{ props.label }}
   </NuxtLink>
 </template>

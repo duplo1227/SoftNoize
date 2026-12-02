@@ -1,6 +1,6 @@
 import type { Locale, PageId } from '~/config/routes'
 
-const COLLECTIONS = { pl: 'pages_pl', ru: 'pages_ru', uk: 'pages_uk' } as const
+const COLLECTIONS = { pl: 'pages_pl', ru: 'pages_ru', ua: 'pages_ua' } as const
 
 /**
  * Loads the copy for one page in the active locale.

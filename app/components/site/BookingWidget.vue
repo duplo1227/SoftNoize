@@ -58,7 +58,8 @@ function loadCal() {
     elementOrSelector: container.value,
     calLink: calLink.value,
     layout: 'month_view',
-    config: { locale: locale.value === 'uk' ? 'uk' : locale.value, utm: utmSummary() },
+    // utm_* as separate keys: Cal.com stores them with the booking (source + language tracking)
+    config: { locale: locale.value === 'ua' ? 'uk' : locale.value, ...getUtm() },
   })
   ns('ui', { hideEventTypeDetails: false, layout: 'month_view', cssVarsPerTheme: { light: { 'cal-brand': '#7d3c53' } } })
   ns('on', {

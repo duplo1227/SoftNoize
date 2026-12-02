@@ -20,7 +20,7 @@ watch(settingsOpen, (open) => {
       v-if="bannerOpen"
       role="dialog"
       aria-labelledby="cookie-title"
-      class="fixed inset-x-0 bottom-0 z-[60] p-3 md:bottom-4 md:left-4 md:right-auto md:max-w-[480px] md:p-0"
+      class="fixed inset-x-0 bottom-0 z-[60] p-3 md:bottom-4 md:left-auto md:right-4 md:max-w-[440px] md:p-0"
     >
       <div class="rounded-lg border border-surface-container-highest bg-surface p-space-md shadow-float md:p-6">
         <h2 id="cookie-title" class="font-serif text-headline-sm text-on-surface">{{ t('cookies.title') }}</h2>

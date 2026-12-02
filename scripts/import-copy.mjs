@@ -12,7 +12,7 @@
 //   "> Developer note:"    -> dropped
 //
 // After the first import, content/ is the source of truth. Re-running this
-// script overwrites content/{pl,ru,uk}/*.md.
+// script overwrites content/{pl,ru,ua}/*.md.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -21,37 +21,37 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const docs = join(root, 'mdreadme')
 
 const PAGE_IDS = ['home', 'vocal', 'mix', 'voice', 'solfege', 'prices', 'trial', 'stage', 'voucher', 'about', 'reviews', 'contact']
-const FILES = { pl: '05-content-pl.md', ru: '06-content-ru.md', uk: '07-content-uk.md' }
+const FILES = { pl: '05-content-pl.md', ru: '06-content-ru.md', ua: '07-content-uk.md' }
 
 // Must match app/config/routes.ts
 const ROUTES = {
-  home: { pl: '/', ru: '/ru', uk: '/uk' },
-  vocal: { pl: '/wokal', ru: '/ru/vokal', uk: '/uk/vokal' },
-  mix: { pl: '/spiew-mikstem', ru: '/ru/vokal-mikst', uk: '/uk/vokal-mikst' },
-  voice: { pl: '/emisja-glosu', ru: '/ru/postanovka-golosa', uk: '/uk/postanovka-golosu' },
-  solfege: { pl: '/solfez', ru: '/ru/solfedzhio', uk: '/uk/solfedzhio' },
-  prices: { pl: '/cennik', ru: '/ru/ceny', uk: '/uk/tsiny' },
-  trial: { pl: '/lekcja-probna', ru: '/ru/probnyy-urok', uk: '/uk/probnyi-urok' },
-  stage: { pl: '/pierwszy-wystep', ru: '/ru/pervoe-vystuplenie', uk: '/uk/pershyi-vystup' },
-  voucher: { pl: '/voucher', ru: '/ru/sertifikat', uk: '/uk/sertyfikat' },
-  about: { pl: '/o-mnie', ru: '/ru/o-pedagoge', uk: '/uk/pro-pedahoha' },
-  reviews: { pl: '/opinie', ru: '/ru/otzyvy', uk: '/uk/vidhuky' },
-  contact: { pl: '/kontakt', ru: '/ru/kontakty', uk: '/uk/kontakty' },
+  home: { pl: '/', ru: '/ru', ua: '/ua' },
+  vocal: { pl: '/wokal', ru: '/ru/vokal', ua: '/ua/vokal' },
+  mix: { pl: '/spiew-mikstem', ru: '/ru/vokal-mikst', ua: '/ua/vokal-mikst' },
+  voice: { pl: '/emisja-glosu', ru: '/ru/postanovka-golosa', ua: '/ua/postanovka-golosu' },
+  solfege: { pl: '/solfez', ru: '/ru/solfedzhio', ua: '/ua/solfedzhio' },
+  prices: { pl: '/cennik', ru: '/ru/ceny', ua: '/ua/tsiny' },
+  trial: { pl: '/lekcja-probna', ru: '/ru/probnyy-urok', ua: '/ua/probnyi-urok' },
+  stage: { pl: '/pierwszy-wystep', ru: '/ru/pervoe-vystuplenie', ua: '/ua/pershyi-vystup' },
+  voucher: { pl: '/voucher', ru: '/ru/sertifikat', ua: '/ua/sertyfikat' },
+  about: { pl: '/o-mnie', ru: '/ru/o-pedagoge', ua: '/ua/pro-pedahoha' },
+  reviews: { pl: '/opinie', ru: '/ru/otzyvy', ua: '/ua/vidhuky' },
+  contact: { pl: '/kontakt', ru: '/ru/kontakty', ua: '/ua/kontakty' },
 }
 
 // Service terms in list items ("... (emisja głosu)" / "...: mikst") become links.
 const TERMS = {
   pl: { 'emisja głosu': 'voice', 'śpiew mikstem': 'mix', 'wokal': 'vocal', 'solfeż': 'solfege', 'pierwszy występ': 'stage' },
   ru: { 'постановка голоса': 'voice', 'микст': 'mix', 'вокал': 'vocal', 'сольфеджио': 'solfege', 'первое выступление': 'stage' },
-  uk: { 'постановка голосу': 'voice', 'мікст': 'mix', 'вокал': 'vocal', 'сольфеджіо': 'solfege', 'перший виступ': 'stage' },
+  ua: { 'постановка голосу': 'voice', 'мікст': 'mix', 'вокал': 'vocal', 'сольфеджіо': 'solfege', 'перший виступ': 'stage' },
 }
 // Phrases in running text that become internal links (first occurrence only).
 const PHRASES = {
   pl: [['w cenniku', 'prices'], ['na stronie Pierwszy występ', 'stage'], ['w regulaminie', 'terms']],
-  ru: [['на странице Цены', 'prices'], ['на странице «Первое выступление»', 'stage'], ['в правилах занятий', 'terms']],
-  uk: [['на сторінці Ціни', 'prices'], ['на сторінці «Перший виступ»', 'stage'], ['у правилах занять', 'terms']],
+  ru: [['на странице Цены', 'prices'], ['на странице Первое выступление', 'stage'], ['в правилах занятий', 'terms']],
+  ua: [['на сторінці Ціни', 'prices'], ['на сторінці Перший виступ', 'stage'], ['у правилах занять', 'terms']],
 }
-const LEGAL = { terms: { pl: '/regulamin', ru: '/ru/pravila', uk: '/uk/pravyla' } }
+const LEGAL = { terms: { pl: '/regulamin', ru: '/ru/pravila', ua: '/ua/pravyla' } }
 const href = (id, loc) => (ROUTES[id] ?? LEGAL[id])[loc]
 
 const PRICE_BY_VALUE = { 120: 'lesson1h', 200: 'lesson2h', 720: 'start', 180: 'startPerLesson', 1490: 'stage' }
@@ -69,7 +69,7 @@ function parseSeo() {
       const m = line.match(/^\| (Title|Description|H1) \|(.*)\|\s*$/)
       if (!m) continue
       const cells = m[2].split('|').map(c => c.replace(/\u0000/g, '|').replace(/\s*\*\(drafted\)\*\s*/g, '').trim())
-      rows[m[1].toLowerCase()] = { pl: cells[0], ru: cells[1], uk: cells[2] }
+      rows[m[1].toLowerCase()] = { pl: cells[0], ru: cells[1], ua: cells[2] }
     }
     if (rows.title) out[key] = rows
   }

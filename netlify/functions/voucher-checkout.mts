@@ -5,7 +5,7 @@ import type { Context } from '@netlify/functions'
 import { products } from '../../app/config/studio'
 import type { ProductId } from '../../app/config/studio'
 
-const LOCALES = new Set(['pl', 'ru', 'uk'])
+const LOCALES = new Set(['pl', 'ru', 'ua'])
 
 export default async (req: Request, _context: Context) => {
   if (req.method !== 'POST') return new Response('Method not allowed', { status: 405 })
@@ -28,18 +28,26 @@ export default async (req: Request, _context: Context) => {
   const origin = process.env.URL ?? new URL(req.url).origin
 
   const stripe = new Stripe(key)
-  const session = await stripe.checkout.sessions.create({
-    mode: 'payment',
-    line_items: [{ price: product.stripePriceId, quantity: 1 }],
-    payment_method_types: ['blik', 'p24', 'card'],
-    currency: 'pln',
-    locale: locale === 'uk' ? 'auto' : (locale as Stripe.Checkout.SessionCreateParams.Locale),
-    customer_creation: 'if_required',
-    metadata: { kind: 'voucher', productId: product.id, recipient, message, locale, utm: (body.utm ?? '').slice(0, 450) },
-    payment_intent_data: { metadata: { kind: 'voucher', productId: product.id } },
-    success_url: `${origin}${path}?checkout=success#voucher-checkout`,
-    cancel_url: `${origin}${path}?checkout=cancel#voucher-checkout`,
-  })
+  let session: Stripe.Checkout.Session
+  try {
+    session = await stripe.checkout.sessions.create({
+      mode: 'payment',
+      line_items: [{ price: product.stripePriceId, quantity: 1 }],
+      // currency comes from the Stripe Price (PLN); BLIK and P24 only work with PLN
+      allowed_payment_method_types: ['blik', 'p24', 'card'],
+      // Stripe Checkout has no Ukrainian UI; 'auto' follows the browser
+      locale: locale === 'ua' ? 'auto' : (locale as Stripe.Checkout.SessionCreateParams.Locale),
+      customer_creation: 'if_required',
+      metadata: { kind: 'voucher', productId: product.id, recipient, message, locale, utm: (body.utm ?? '').slice(0, 450) },
+      payment_intent_data: { metadata: { kind: 'voucher', productId: product.id } },
+      success_url: `${origin}${path}?checkout=success#voucher-checkout`,
+      cancel_url: `${origin}${path}?checkout=cancel#voucher-checkout`,
+    })
+  }
+  catch (err) {
+    console.error('Stripe checkout failed', err)
+    return Response.json({ error: 'Checkout failed' }, { status: 502 })
+  }
 
   return Response.json({ url: session.url })
 }

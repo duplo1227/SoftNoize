@@ -1,4 +1,4 @@
-# 07 — Page copy: Ukrainian (UK, /uk)
+# 07 — Page copy: Ukrainian (UK, /ua)
 
 Ukrainian copy for the 12 core pages, written for the Ukrainian keywords (not a literal translation of PL). The reader is addressed with "ви".
 
@@ -13,7 +13,7 @@ How to use this file:
 
 ---
 
-## 1. Головна — /uk
+## 1. Головна — /ua
 
 **H1:** Уроки вокалу у Вроцлаві — від першого уроку до першої сцени
 
@@ -84,7 +84,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на пробний урок]**
 
-## 2. Вокал — /uk/vokal
+## 2. Вокал — /ua/vokal
 
 **H1:** Вокал — від попу до опери
 
@@ -130,7 +130,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 3. Мікст — /uk/vokal-mikst
+## 3. Мікст — /ua/vokal-mikst
 
 **H1:** Спів мікстом — високі ноти без крику
 
@@ -163,7 +163,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 4. Постановка голосу — /uk/postanovka-golosu
+## 4. Постановка голосу — /ua/postanovka-golosu
 
 **H1:** Постановка голосу — співайте вільно, без затисків
 
@@ -197,7 +197,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 5. Сольфеджіо — /uk/solfedzhio
+## 5. Сольфеджіо — /ua/solfedzhio
 
 **H1:** Сольфеджіо і теорія музики — без нудьги
 
@@ -232,7 +232,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 6. Ціни — /uk/tsiny
+## 6. Ціни — /ua/tsiny
 
 **H1:** Ціни на уроки вокалу
 
@@ -263,7 +263,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 7. Пробний урок — /uk/probnyi-urok
+## 7. Пробний урок — /ua/probnyi-urok
 
 **H1:** Безкоштовний пробний урок — дізнайтеся, як може звучати ваш голос
 
@@ -301,7 +301,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 > Developer note: this page is the paid-ads landing page. Use the landing layout (no main menu) and embed the booking calendar directly on the page (see `02`, booking). The CTA buttons on this page scroll to the calendar instead of linking to another page.
 
-## 8. Перший виступ — /uk/pershyi-vystup
+## 8. Перший виступ — /ua/pershyi-vystup
 
 **H1:** Ваш перший виступ у караоке — підготуємо разом
 
@@ -341,7 +341,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 9. Подарунковий сертифікат — /uk/sertyfikat
+## 9. Подарунковий сертифікат — /ua/sertyfikat
 
 **H1:** Сертифікат на уроки вокалу — подарунок, що звучить
 
@@ -376,7 +376,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Купити сертифікат]**
 
-## 10. Про педагога — /uk/pro-pedahoha
+## 10. Про педагога — /ua/pro-pedahoha
 
 > Developer note: written in the teacher's first person. Facts in brackets will be filled in after an interview with the teacher. Never invent biography details. The past-tense form «Як я почав співати» assumes a male teacher; if the teacher is a woman, use «почала» (and adjust any other masculine forms in the filled-in bio).
 
@@ -408,7 +408,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 **[Записатися на безкоштовний пробний урок]**
 
-## 11. Відгуки — /uk/vidhuky
+## 11. Відгуки — /ua/vidhuky
 
 **H1:** Що кажуть учні
 
@@ -428,7 +428,7 @@ Soft Noize — невелика школа вокалу у Вроцлаві, д�
 
 > Developer note: launch this page (index + navigation + footer link) only once there are 10+ real reviews. Until then: noindex, not linked, and the reviews block is shown on the home page instead.
 
-## 12. Контакти — /uk/kontakty
+## 12. Контакти — /ua/kontakty
 
 **H1:** Контакти і як дістатися
 

@@ -13,10 +13,10 @@ export default defineContentConfig({
   collections: {
     pages_pl: defineCollection({ type: 'page', source: { include: 'pl/*.md', prefix: '' }, schema: pageSchema }),
     pages_ru: defineCollection({ type: 'page', source: { include: 'ru/*.md', prefix: '' }, schema: pageSchema }),
-    pages_uk: defineCollection({ type: 'page', source: { include: 'uk/*.md', prefix: '' }, schema: pageSchema }),
+    pages_ua: defineCollection({ type: 'page', source: { include: 'ua/*.md', prefix: '' }, schema: pageSchema }),
     blog_pl: defineCollection({ type: 'page', source: { include: 'blog/pl/*.md', prefix: '' }, schema: blogSchema() }),
     blog_ru: defineCollection({ type: 'page', source: { include: 'blog/ru/*.md', prefix: '' }, schema: blogSchema() }),
-    blog_uk: defineCollection({ type: 'page', source: { include: 'blog/uk/*.md', prefix: '' }, schema: blogSchema() }),
+    blog_ua: defineCollection({ type: 'page', source: { include: 'blog/ua/*.md', prefix: '' }, schema: blogSchema() }),
   },
 })
 

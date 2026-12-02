@@ -66,8 +66,10 @@ export default defineNuxtPlugin(() => {
         if (self.callMethod) self.callMethod(...args)
         else self.queue.push(args)
       } as unknown as Window['fbq'] & { queue: unknown[], loaded: boolean, version: string, push: unknown }
-      Object.assign(n!, { queue: [], loaded: true, version: '2.0' })
-      window.fbq = n
+      // Same shape as Meta's official snippet: fbq.push = fbq and window._fbq
+      Object.assign(n!, { queue: [], loaded: true, version: '2.0', push: n })
+      window.fbq = n;
+      (window as unknown as { _fbq: unknown })._fbq = n
       injectScript('https://connect.facebook.net/en_US/fbevents.js', 'fbq')
       window.fbq!('init', config.metaPixelId)
       window.fbq!('track', 'PageView')

@@ -2,7 +2,7 @@
 import { products, studio, teachers } from '~/config/studio'
 
 const { t } = useI18n()
-// hreflang (pl, ru, uk, x-default -> pl), canonical and <html lang>
+// hreflang (pl, ru, uk-UA for the /ua locale, x-default -> pl), canonical and <html lang>
 const head = useLocaleHead({ dir: false, lang: true, seo: true })
 
 useHead(() => ({

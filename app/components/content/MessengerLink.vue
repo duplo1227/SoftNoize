@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const props = defineProps<{ kind: 'whatsapp' | 'telegram' | 'viber', label?: string }>()
-const pageType = useState<string>('pageType')
+const pageId = useCurrentPageId()
 </script>
 
 <template>
-  <SiteMessengerChip :kind="props.kind" :label="props.label" variant="button" :location="`${pageType}_content`" />
+  <SiteMessengerChip :kind="props.kind" :label="props.label" variant="button" :location="`${pageId}_content`" />
 </template>

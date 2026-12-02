@@ -9,7 +9,7 @@ const loc = locale.value as Locale
 const route = useRoute()
 const link = usePageLink()
 const setI18nParams = useSetI18nParams()
-const collection = (l: Locale) => `blog_${l}` as 'blog_pl' | 'blog_ru' | 'blog_uk'
+const collection = (l: Locale) => `blog_${l}` as 'blog_pl' | 'blog_ru' | 'blog_ua'
 
 const { data: article } = await useAsyncData(`article-${loc}-${route.params.slug}`, () =>
   queryCollection(collection(loc)).where('slug', '=', String(route.params.slug)).where('draft', '=', false).first(),
@@ -19,7 +19,7 @@ if (!article.value) throw createError({ statusCode: 404, statusMessage: 'Not fou
 // Slugs of the translations for the language switcher / hreflang
 const { data: translations } = await useAsyncData(`article-tr-${article.value.translationKey}`, async () => {
   const out: Partial<Record<Locale, string>> = {}
-  for (const l of ['pl', 'ru', 'uk'] as Locale[]) {
+  for (const l of ['pl', 'ru', 'ua'] as Locale[]) {
     const a = await queryCollection(collection(l)).where('translationKey', '=', article.value!.translationKey).where('draft', '=', false).first()
     if (a) out[l] = a.slug
   }
@@ -34,7 +34,7 @@ useSchemaOrg([
 ])
 
 const toc = computed(() => article.value?.body?.toc?.links ?? [])
-const dateText = computed(() => new Intl.DateTimeFormat(loc === 'uk' ? 'uk-UA' : loc, { dateStyle: 'long' }).format(new Date(article.value!.date)))
+const dateText = computed(() => new Intl.DateTimeFormat(loc === 'ua' ? 'uk-UA' : loc, { dateStyle: 'long' }).format(new Date(article.value!.date)))
 </script>
 
 <template>

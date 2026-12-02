@@ -33,7 +33,7 @@ Whether the teacher teaches children is not yet confirmed (see `09`). There is n
 
 ## Language strategy
 
-The site is fully available in three languages: Polish (default, site root), Russian and Ukrainian. Social media runs in Ukrainian and Russian and links straight to `/uk/...` or `/ru/...`. Paid ads (Google Ads, Meta Ads) run only in Polish and land only on Polish pages. There is no English version.
+The site is fully available in three languages: Polish (default, site root), Russian and Ukrainian. Social media runs in Ukrainian and Russian and links straight to `/ua/...` or `/ru/...`. Paid ads (Google Ads, Meta Ads) run only in Polish and land only on Polish pages. There is no English version.
 
 ## Products and prices
 

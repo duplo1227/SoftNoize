@@ -20,12 +20,12 @@ Node 22 or 24 LTS recommended (Netlify uses 22).
 |---|---|
 | Prices, terms, contact, messengers, teacher, Stripe Price IDs | `app/config/studio.ts` (single source; `null` = not confirmed → visible placeholder) |
 | Page ids ↔ URLs per language | `app/config/routes.ts` |
-| Page copy + SEO (title, description, H1, FAQ) | `content/{pl,ru,uk}/<pageId>.md` |
-| UI microcopy (nav, forms, cookie banner, 404…) | `i18n/locales/{pl,ru,uk}.json` |
+| Page copy + SEO (title, description, H1, FAQ) | `content/{pl,ru,ua}/<pageId>.md` |
+| UI microcopy (nav, forms, cookie banner, 404…) | `i18n/locales/{pl,ru,ua}.json` |
 | Design tokens | `app/assets/css/main.css` (`@theme`) |
-| Blog articles | `content/blog/{pl,ru,uk}/*.md` (`draft: false` to publish) |
+| Blog articles | `content/blog/{pl,ru,ua}/*.md` (`draft: false` to publish) |
 | Voucher checkout (Stripe) | `netlify/functions/voucher-checkout.mts` |
-| Redirects, headers | `netlify.toml` |
+| Redirects / headers | `public/_redirects` / `netlify.toml` |
 
 Content is read only through `usePage()` / `useStudio()` so the source can move to Storyblok (phase 2) without touching components.
 
@@ -39,7 +39,7 @@ Markdown with a few components:
 - `:todo[…]` — visible placeholder for a missing fact
 - `::page-section`, `:::card-grid`, `:::steps`, `::faq-block` (FAQ comes from frontmatter `faq`)
 
-`npm run import-copy` re-imports `mdreadme/05–07` + `04` and **overwrites** `content/{pl,ru,uk}`. Use it only before manual edits begin.
+`npm run import-copy` re-imports `mdreadme/05–07` + `04` and **overwrites** `content/{pl,ru,ua}`. Use it only before manual edits begin.
 
 ## Go-live switches
 
