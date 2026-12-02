@@ -75,23 +75,33 @@ function loadCal() {
     <div class="container-sn">
       <div class="mx-auto max-w-3xl text-center">
         <h2 id="booking-title" class="h-section">{{ t('booking.title') }}</h2>
-        <p class="mt-3 text-body-md text-on-surface-variant">{{ t('booking.text') }}</p>
+        <p class="mt-3 text-body-md text-on-surface-variant">{{ useCal ? t('booking.text') : t('booking.formText') }}</p>
       </div>
 
-      <div v-if="useCal" class="mt-space-lg overflow-hidden rounded-lg border border-surface-container-highest bg-surface shadow-float">
-        <div v-show="state !== 'idle'" ref="container" class="min-h-[640px] w-full" />
-        <div v-if="state === 'idle'" class="flex min-h-[320px] flex-col items-center justify-center gap-4 p-8 text-center">
-          <Icon name="material-symbols:calendar-month-outline" class="h-12 w-12 text-primary-container" aria-hidden="true" />
-          <button type="button" class="btn-primary" @click="loadCal">{{ t('booking.show') }}</button>
-          <p class="max-w-md text-label-sm text-on-surface-variant">{{ t('booking.notice') }}</p>
+      <!-- Design: summary panel left, calendar / form right -->
+      <div class="mt-space-lg grid overflow-hidden rounded-lg border border-surface-container-highest bg-surface shadow-float lg:grid-cols-12">
+        <aside class="border-b border-surface-container-highest bg-surface-container-low p-6 md:p-8 lg:col-span-4 lg:border-b-0 lg:border-r">
+          <p class="text-label-sm uppercase text-secondary">{{ t('booking.summary') }}</p>
+          <p class="mb-6 mt-1 font-serif text-headline-sm text-on-surface">{{ t('products.trial.name') }}</p>
+          <SiteLessonFacts with-place />
+        </aside>
+
+        <div class="p-5 md:p-8 lg:col-span-8">
+          <template v-if="useCal">
+            <div v-show="state !== 'idle'" ref="container" class="min-h-[640px] w-full" />
+            <div v-if="state === 'idle'" class="flex min-h-[320px] flex-col items-center justify-center gap-4 text-center">
+              <Icon name="material-symbols:calendar-month-outline" class="h-12 w-12 text-primary-container" aria-hidden="true" />
+              <button type="button" class="btn-primary" @click="loadCal">{{ t('booking.show') }}</button>
+              <p class="max-w-md text-label-sm text-on-surface-variant">{{ t('booking.notice') }}</p>
+            </div>
+            <p v-if="state === 'loading'" class="p-4 text-center text-on-surface-variant" role="status">{{ t('booking.loading') }}</p>
+            <details class="mt-6 border-t border-surface-container-highest pt-4">
+              <summary class="cursor-pointer text-label-lg text-primary-container">{{ t('booking.fallbackTitle') }}</summary>
+              <LeadForm form-name="lead" source="trial" class="mt-4" plain />
+            </details>
+          </template>
+          <LeadForm v-else form-name="lead" source="trial" plain />
         </div>
-        <p v-if="state === 'loading'" class="p-4 text-center text-on-surface-variant" role="status">{{ t('booking.loading') }}</p>
-      </div>
-
-      <div class="mt-space-lg flex flex-col items-center gap-4">
-        <p v-if="!useCal" class="max-w-2xl text-center text-body-md text-on-surface-variant">{{ t('booking.unavailable') }}</p>
-        <h3 v-else class="font-serif text-headline-sm text-on-surface">{{ t('booking.fallbackTitle') }}</h3>
-        <LeadForm form-name="lead" source="trial" />
       </div>
     </div>
   </section>

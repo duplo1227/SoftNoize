@@ -11,7 +11,7 @@ Lekcje wokalu w Soft Noize to praca z Twoim głosem w stylu, który lubisz. Pop,
 ::page-section{variant="default"}
 ## Z czym przychodzą do nas uczniowie
 
-:::card-grid
+:::check-list
 - „Chcę śpiewać jak mój ulubiony wykonawca, ale brzmię płasko.”
 - „Mam głos, ale nie wiem, co z nim zrobić.”
 - „Śpiewam w zespole i po próbie nie mam głosu.”

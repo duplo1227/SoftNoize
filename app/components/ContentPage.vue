@@ -26,7 +26,7 @@ provide(PAGE_KEY, ctx)
 </script>
 
 <template>
-  <div class="content-page">
+  <div class="content-page" :class="`page-${props.pageId}`">
     <ContentRenderer v-if="page" :value="page" class="contents" />
     <slot />
   </div>

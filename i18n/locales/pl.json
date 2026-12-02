@@ -27,7 +27,8 @@
     "contact": "Kontakt",
     "terms": "Regulamin",
     "privacy": "Polityka prywatności",
-    "trial": "Lekcja próbna"
+    "trial": "Lekcja próbna",
+    "pickTime": "Wybierz termin"
   },
   "footer": {
     "lessons": "Zajęcia",
@@ -77,12 +78,34 @@
     "featured": "Od techniki do sceny"
   },
   "products": {
-    "trial": { "name": "Lekcja próbna", "includes": "60 min: poznajemy Twój głos i ustalamy plan" },
-    "lesson1h": { "name": "Lekcja 1 h", "includes": "ćwiczenia i praca nad jedną piosenką", "voucherFor": "na spróbowanie, jako dodatek do innego prezentu" },
-    "lesson2h": { "name": "Lekcja 2 h", "includes": "pełna lekcja: technika, piosenka, solfeż", "voucherFor": "pełna lekcja z pracą nad wybraną piosenką" },
-    "start": { "name": "Pakiet „Start”", "includes": "4 lekcje po 2 h", "voucherFor": "4 lekcje dla kogoś, kto chce zacząć regularnie" },
-    "stage": { "name": "Pakiet „Pierwsza scena”", "includes": "8 lekcji po 2 h, próba, występ na wieczorze karaoke i nagranie wideo", "voucherFor": "8 lekcji i występ na wieczorze karaoke" },
-    "voucher": { "name": "Voucher prezentowy", "includes": "dowolna lekcja lub pakiet" }
+    "trial": {
+      "name": "Lekcja próbna",
+      "includes": "60 min: poznajemy Twój głos i ustalamy plan"
+    },
+    "lesson1h": {
+      "name": "Lekcja 1 h",
+      "includes": "ćwiczenia i praca nad jedną piosenką",
+      "voucherFor": "na spróbowanie, jako dodatek do innego prezentu"
+    },
+    "lesson2h": {
+      "name": "Lekcja 2 h",
+      "includes": "pełna lekcja: technika, piosenka, solfeż",
+      "voucherFor": "pełna lekcja z pracą nad wybraną piosenką"
+    },
+    "start": {
+      "name": "Pakiet „Start”",
+      "includes": "4 lekcje po 2 h",
+      "voucherFor": "4 lekcje dla kogoś, kto chce zacząć regularnie"
+    },
+    "stage": {
+      "name": "Pakiet „Pierwsza scena”",
+      "includes": "8 lekcji po 2 h, próba, występ na wieczorze karaoke i nagranie wideo",
+      "voucherFor": "8 lekcji i występ na wieczorze karaoke"
+    },
+    "voucher": {
+      "name": "Voucher prezentowy",
+      "includes": "dowolna lekcja lub pakiet"
+    }
   },
   "cta": {
     "trial": "Zapisz się na darmową lekcję próbną",
@@ -97,7 +120,9 @@
     "loading": "Wczytujemy kalendarz…",
     "notice": "Kalendarz rezerwacji dostarcza Cal.com. Wczyta się dopiero po kliknięciu.",
     "unavailable": "Kalendarz rezerwacji nie jest jeszcze podłączony. Zostaw kontakt poniżej, a zaproponujemy termin.",
-    "fallbackTitle": "Wolisz, żebyśmy się odezwali?"
+    "fallbackTitle": "Wolisz, żebyśmy się odezwali?",
+    "summary": "Twoja lekcja próbna",
+    "formText": "Zostaw imię i kontakt — zaproponujemy wolny termin."
   },
   "form": {
     "title": "Napisz do nas",
@@ -182,13 +207,32 @@
       "h1": "Regulamin",
       "title": "Regulamin zajęć | Soft Noize",
       "description": "Regulamin lekcji śpiewu w Soft Noize: rezerwacja, płatności, lekcja próbna, przekładanie zajęć, ważność pakietów i voucherów.",
-      "sections": ["Usługodawca", "Rezerwacja", "Płatności", "Lekcja próbna", "Przekładanie i odwoływanie zajęć", "Ważność pakietów i voucherów", "Zwroty", "Prawo odstąpienia od umowy (14 dni) przy zakupie online", "Reklamacje i kontakt"]
+      "sections": [
+        "Usługodawca",
+        "Rezerwacja",
+        "Płatności",
+        "Lekcja próbna",
+        "Przekładanie i odwoływanie zajęć",
+        "Ważność pakietów i voucherów",
+        "Zwroty",
+        "Prawo odstąpienia od umowy (14 dni) przy zakupie online",
+        "Reklamacje i kontakt"
+      ]
     },
     "privacy": {
       "h1": "Polityka prywatności",
       "title": "Polityka prywatności | Soft Noize",
       "description": "Jak Soft Noize przetwarza dane osobowe: formularze, rezerwacje, pliki cookies, Twoje prawa i kontakt.",
-      "sections": ["Administrator danych", "Jakie dane zbieramy (formularze i rezerwacje)", "Cel i podstawa prawna", "Podmioty przetwarzające (Netlify, Cal.com, Google Analytics, Meta, Stripe, usługa wysyłki e-maili)", "Pliki cookies i zmiana zgody", "Okres przechowywania", "Twoje prawa", "Kontakt"]
+      "sections": [
+        "Administrator danych",
+        "Jakie dane zbieramy (formularze i rezerwacje)",
+        "Cel i podstawa prawna",
+        "Podmioty przetwarzające (Netlify, Cal.com, Google Analytics, Meta, Stripe, usługa wysyłki e-maili)",
+        "Pliki cookies i zmiana zgody",
+        "Okres przechowywania",
+        "Twoje prawa",
+        "Kontakt"
+      ]
     }
   },
   "blog": {
@@ -199,5 +243,20 @@
   },
   "stage": {
     "nextEvening": "Najbliższy wieczór"
+  },
+  "facts": {
+    "price": "Cena",
+    "duration": "Czas",
+    "format": "Forma",
+    "oneOnOne": "1 na 1",
+    "languages": "Języki",
+    "place": "Miejsce",
+    "about": "ok. {n} min"
+  },
+  "hero": {
+    "trialTitle": "Zacznij od lekcji próbnej",
+    "voucherFrom": "od {price} zł",
+    "stageNote": "Cena pakietu",
+    "photoPending": "zdjęcie"
   }
 }

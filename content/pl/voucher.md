@@ -22,9 +22,9 @@ Voucher jest ważny :todo[6 miesięcy] od zakupu. Osoba obdarowana sama wybiera 
 
 :::card-grid
 - **Prezent na urodziny we Wrocławiu**{.inline}, kiedy masz już dość kart podarunkowych do sklepów.
-- **Prezent na święta** dla kogoś, kto śpiewa kolędy głośniej niż reszta rodziny.
-- **Walentynki i rocznice.** Można kupić dwa vouchery i przygotować wspólną piosenkę.
-- **Dzień Matki, Dzień Ojca, pożegnanie w pracy.** Oryginalny prezent we Wrocławiu, który nie wymaga zgadywania rozmiaru.
+- **Prezent na święta**{.inline} dla kogoś, kto śpiewa kolędy głośniej niż reszta rodziny.
+- **Walentynki i rocznice.**{.inline} Można kupić dwa vouchery i przygotować wspólną piosenkę.
+- **Dzień Matki, Dzień Ojca, pożegnanie w pracy.**{.inline} Oryginalny prezent we Wrocławiu, który nie wymaga zgadywania rozmiaru.
 :::
 ::
 

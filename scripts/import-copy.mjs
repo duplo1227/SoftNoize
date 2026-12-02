@@ -194,7 +194,6 @@ function convertPage(pageId, loc, raw) {
       if (/^(- |\d+\. )/.test(p)) {
         p = p.split('\n').map(l => /^- /.test(l) ? linkListItem(l, pageId, loc) : l).join('\n')
       }
-      p = p.replace(/^(- )?\*\*([^*]+)\*\*(?=,)/gm, (_, dash, b) => `${dash ?? ''}**${b}**{.inline}`)
       converted.push(p.split('\n').map(l => convertInline(l, pageId, loc, used)).join('\n'))
     }
 
@@ -219,7 +218,7 @@ function convertPage(pageId, loc, raw) {
     const flushCards = () => { if (buffer.length) { parts.push(`:::card-grid\n${buffer.join('\n\n')}\n:::`); buffer = [] } }
     for (const c of converted) {
       const isLeadPara = /^\*\*[^\[*][^*]*\*\*/.test(c) && !c.startsWith('- ')
-      if (/^- /.test(c) && c.split('\n').length >= 3) { flushCards(); parts.push(`:::card-grid\n${c}\n:::`) }
+      if (/^- /.test(c) && c.split('\n').length >= 3) { flushCards(); parts.push(listBlock(c)) }
       else if (/^\d+\. /.test(c)) { flushCards(); parts.push(`:::steps\n${c}\n:::`) }
       else if (isLeadPara) buffer.push(c)
       else { flushCards(); parts.push(c) }
@@ -236,6 +235,20 @@ function convertPage(pageId, loc, raw) {
   })
 
   return { body: out.join('\n\n') + '\n', faq }
+}
+
+// A list section: short plain items -> compact check list; otherwise cards.
+function listBlock(list) {
+  const items = list.split('\n').filter(l => l.startsWith('- '))
+  const plain = items.map(l => l.slice(2).replace(/\[([^\]]*)\]\([^)]*\)/g, '$1'))
+  if (items.every(l => !l.includes('**') && !l.includes('](')) && plain.every(t => t.length <= 70))
+    return `:::check-list\n${list}\n:::`
+  // Bold leads become card headings only if every lead is a complete phrase
+  // ("Chcesz spróbować?"); otherwise all stay inline so cards look the same.
+  const leads = items.map(l => l.match(/^- \*\*([^*]+)\*\*/)?.[1]).filter(Boolean)
+  if (leads.length && leads.some(b => !/[.?!:]$/.test(b.trim())))
+    list = list.replace(/^- \*\*([^*]+)\*\*/gm, '- **$1**{.inline}')
+  return `:::card-grid\n${list}\n:::`
 }
 
 function yamlStr(s) { return JSON.stringify(s) }

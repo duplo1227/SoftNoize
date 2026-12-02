@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Lead form (fallback for booking, contact page). Submitted to Netlify Forms with
 // honeypot; Netlify's spam filter runs server-side. Sends language, page and UTM.
-const props = withDefaults(defineProps<{ formName?: string, source?: string }>(), {
+const props = withDefaults(defineProps<{ formName?: string, source?: string, plain?: boolean }>(), {
   formName: 'lead',
   source: 'contact',
 })
@@ -53,7 +53,7 @@ async function submit(e: Event) {
 </script>
 
 <template>
-  <div class="lead-form not-prose w-full max-w-2xl">
+  <div class="lead-form not-prose w-full" :class="props.plain ? '' : 'max-w-2xl'">
     <p v-if="status === 'success'" role="status" class="rounded border border-surface-container-highest bg-surface p-6 text-body-md text-on-surface">
       <Icon name="material-symbols:check-circle-outline" class="mr-2 inline h-6 w-6 text-primary-container" aria-hidden="true" />
       {{ t('form.success') }}
@@ -65,7 +65,7 @@ async function submit(e: Event) {
       data-netlify="true"
       netlify-honeypot="bot-field"
       novalidate
-      class="grid gap-5 rounded border border-surface-container-highest bg-surface-container-low p-space-md md:p-space-lg"
+      :class="props.plain ? 'grid gap-5' : 'grid gap-5 rounded border border-surface-container-highest bg-surface-container-low p-space-md md:p-space-lg'"
       @submit.prevent="submit"
     >
       <input type="hidden" name="form-name" :value="props.formName">

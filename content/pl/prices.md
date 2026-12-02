@@ -23,9 +23,9 @@ W cenie lekcji masz dostęp do sali z instrumentem i nagłośnieniem, nagrania p
 ## Który wariant wybrać
 
 :::card-grid
-- **Chcesz spróbować?** Zacznij od darmowej lekcji próbnej. Do niczego nie zobowiązuje.
+- **Chcesz spróbować?**{.inline} Zacznij od darmowej lekcji próbnej. Do niczego nie zobowiązuje.
 - **Masz konkretny problem**{.inline}, na przykład wysokie dźwięki? Pakiet „Start” wystarczy, żeby wyraźnie ruszyć z miejsca.
-- **Chcesz zaśpiewać przed ludźmi?** Pakiet „Pierwsza scena” prowadzi od techniki do występu. Więcej przeczytasz [na stronie Pierwszy występ](/pierwszy-wystep).
+- **Chcesz zaśpiewać przed ludźmi?**{.inline} Pakiet „Pierwsza scena” prowadzi od techniki do występu. Więcej przeczytasz [na stronie Pierwszy występ](/pierwszy-wystep).
 :::
 ::
 

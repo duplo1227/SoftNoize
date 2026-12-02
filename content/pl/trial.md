@@ -31,7 +31,7 @@ Wiele osób boi się, że na pierwszej lekcji usłyszą „to nie dla ciebie”.
 ::page-section{variant="default"}
 ## Co zabrać
 
-:::card-grid
+:::check-list
 - butelkę wody
 - wygodne ubranie
 - piosenkę, którą lubisz (wystarczy link do YouTube lub Spotify)

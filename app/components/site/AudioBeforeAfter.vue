@@ -37,7 +37,7 @@ function onTime(i: number) {
 </script>
 
 <template>
-  <div class="media-tile rounded border border-surface-container-highest bg-surface p-6 sm:p-8" :data-note="props.note">
+  <div class="media-tile" :class="props.recordings?.length ? 'rounded border border-surface-container-highest bg-surface p-6 sm:p-8' : ''" :data-note="props.note">
     <h3 v-if="props.title" class="mb-6 border-b border-surface-container-highest pb-4 font-serif text-[20px] text-on-surface">{{ props.title }}</h3>
     <template v-if="props.recordings?.length">
       <div v-for="(r, i) in props.recordings" :key="r.src" class="mb-5 last:mb-0">
@@ -59,7 +59,7 @@ function onTime(i: number) {
       </div>
     </template>
     <!-- Empty state: same shape as the design's audio row, disabled -->
-    <div v-else class="flex items-center gap-4 rounded border border-dashed border-outline-variant bg-surface-container-low p-3" data-todo>
+    <div v-else class="flex items-center gap-4 rounded border border-dashed border-outline-variant bg-surface p-4" data-todo>
       <span class="flex h-12 w-12 items-center justify-center rounded bg-surface-container-highest text-on-surface-variant" aria-hidden="true">
         <Icon name="material-symbols:play-arrow-rounded" class="h-6 w-6" />
       </span>

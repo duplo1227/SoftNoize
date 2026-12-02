@@ -17,7 +17,7 @@ Nazywam się :todo[Imię Nazwisko] i jestem nauczycielem śpiewu we Wrocławiu. 
 ::page-section{variant="default"}
 ## Wykształcenie i doświadczenie
 
-:::card-grid
+:::check-list
 - :todo[uczelnia / szkoła muzyczna, kierunek, rok]
 - :todo[doświadczenie sceniczne: koncerty, zespoły, opera, musical]
 - :todo[od kiedy uczy i ilu uczniów mniej więcej miał]

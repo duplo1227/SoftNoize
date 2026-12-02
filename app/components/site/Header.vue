@@ -38,7 +38,7 @@ function onDropdownFocusOut(e: FocusEvent) {
 <template>
   <header class="sticky top-0 z-50 border-b border-surface-container-highest bg-surface/95 backdrop-blur-md">
     <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-margin-mobile md:px-6">
-      <SiteLogo />
+      <SiteLogo :compact="props.minimal" />
 
       <!-- Desktop navigation -->
       <nav v-if="!props.minimal" :aria-label="t('a11y.mainNav')" class="hidden items-center gap-6 xl:flex">
@@ -83,6 +83,15 @@ function onDropdownFocusOut(e: FocusEvent) {
           {{ t('nav.trial') }}
         </NuxtLink>
         <SiteLangSwitcher v-if="props.minimal" class="flex sm:hidden" />
+        <!-- Landing page: the only action is booking -->
+        <a
+          v-if="props.minimal"
+          href="#booking"
+          class="inline-flex min-h-11 items-center justify-center whitespace-nowrap rounded bg-primary-container px-3 text-[13px] font-semibold text-on-primary transition-colors hover:bg-primary sm:px-5 sm:text-sm"
+          @click="trialClick('header_landing')"
+        >
+          {{ t('nav.pickTime') }}
+        </a>
         <button
           v-if="!props.minimal"
           type="button"

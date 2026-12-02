@@ -172,9 +172,9 @@
   .prose-sn strong { @apply font-semibold text-on-surface; }
   .prose-sn a:not([class*="btn"]) { @apply link-text; }
   .prose-sn :is(h2, h3) a:not([class*="btn"]) { color: inherit; text-decoration: none; font-weight: inherit; }
-  .prose-sn ul:not(.card-grid ul) { @apply list-none space-y-3; }
-  .prose-sn ul:not(.card-grid ul) > li { @apply relative pl-7; }
-  .prose-sn ul:not(.card-grid ul) > li::before {
+  .prose-sn ul:not(.card-grid ul, .check-list ul) { @apply list-none space-y-3; }
+  .prose-sn ul:not(.card-grid ul, .check-list ul) > li { @apply relative pl-7; }
+  .prose-sn ul:not(.card-grid ul, .check-list ul) > li::before {
     content: "";
     @apply absolute left-1 top-[0.7em] h-2 w-2 rounded-sm bg-secondary;
   }
@@ -199,18 +199,18 @@
   .sn-section-body > p,
   .sn-section-body > ul { @apply max-w-3xl; }
   @media (min-width: 1024px) {
-    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile)) {
+    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile, .check-list)) {
       grid-template-columns: 5fr 7fr;
       column-gap: 3.5rem;
       row-gap: 0;
     }
-    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile)) > h2 {
+    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile, .check-list)) > h2 {
       grid-column: 1; grid-row: 1 / span 20; margin: 0;
     }
-    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile)) > :not(h2) {
+    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile, .check-list)) > :not(h2) {
       grid-column: 2;
     }
-    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile)) > :not(h2) + :not(h2) {
+    .sn-section-body:not(:has(.card-grid, .steps, table, .price-table, .lead-form, .contact-details, .media-tile, .check-list)) > :not(h2) + :not(h2) {
       margin-top: 1.25rem;
     }
   }
@@ -241,17 +241,39 @@
     content: counter(card, decimal-leading-zero);
     @apply mb-2 block font-serif text-headline-sm text-secondary;
   }
+  .card-grid > ul > li:has(a) { @apply relative pr-12 hover:border-primary-container; }
+  .card-grid > ul > li:has(a) a::after { content: ""; @apply absolute inset-0 rounded; }
+  .card-grid > ul > li:has(a)::after {
+    content: "→";
+    @apply absolute bottom-5 right-6 font-sans text-[20px] text-primary-container transition-transform;
+  }
+  .card-grid > ul > li:has(a):hover::after { @apply translate-x-1; }
   .card-grid > ul > li > strong:first-child:not(.inline),
   .card-grid > p > strong:first-child:not(.inline) {
     @apply mb-2 block font-serif text-headline-sm font-medium text-on-surface;
+  }
+
+  /* Compact list for short items */
+  .check-list { @apply max-w-none; }
+  .check-list > ul { @apply grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2; }
+  .check-list > ul:has(> li:nth-child(3):last-child) { @apply lg:grid-cols-3; }
+  .check-list > ul:has(> li:nth-child(4)) { @apply lg:grid-cols-2; }
+  .check-list > ul > li {
+    @apply relative m-0 flex items-start gap-3 rounded border border-surface-container-highest bg-surface-container-low px-5 py-4 text-[17px] leading-relaxed text-on-surface;
+  }
+  .content-page .sn-section:nth-of-type(even) .check-list > ul > li { @apply bg-surface; }
+  .check-list > ul > li::before {
+    content: "";
+    @apply mt-[0.6em] h-2 w-2 shrink-0 rounded-sm bg-secondary;
   }
 
   /* Numbered path (StudentPath) */
   .steps { counter-reset: step; @apply max-w-none; }
   .steps > ol { @apply grid list-none grid-cols-1 gap-6 p-0 md:grid-cols-2; }
   .steps > ol:has(> li:nth-child(4):last-child) { @apply lg:grid-cols-4; }
-  .steps > ol:has(> li:nth-child(3):last-child),
-  .steps > ol:has(> li:nth-child(5)) { @apply lg:grid-cols-3; }
+  .steps > ol:has(> li:nth-child(3):last-child) { @apply lg:grid-cols-3; }
+  .steps > ol:has(> li:nth-child(5):last-child) { @apply lg:grid-cols-5 lg:gap-4; }
+  .steps > ol:has(> li:nth-child(6)) { @apply lg:grid-cols-3; }
   .steps > ol > li {
     counter-increment: step;
     @apply m-0 rounded border border-surface-container-highest bg-surface-container-low p-6 text-[16px] leading-relaxed text-on-surface-variant;
@@ -259,17 +281,26 @@
   .content-page .sn-section:nth-of-type(even) .steps > ol > li { @apply bg-surface; }
   .steps > ol > li::before {
     content: counter(step);
-    @apply mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-primary-container font-serif text-[18px] text-on-primary;
+    /* lining numerals: Playfair's default old-style digits sit off-centre in a circle */
+    @apply mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-primary-container font-serif text-[18px] leading-none lining-nums text-on-primary;
   }
-  .steps > ol > li:last-child:nth-child(4)::before { @apply bg-secondary; }
+  .page-home .steps > ol > li:last-child:nth-child(4)::before { @apply bg-secondary; }
+  /* phones: number beside the text instead of above it */
+  @media (max-width: 767px) {
+    .steps > ol { @apply gap-3; }
+    .steps > ol > li { @apply relative py-5 pl-[4.25rem] pr-5; }
+    .steps > ol > li::before { @apply absolute left-5 top-5 m-0 h-9 w-9; }
+  }
   .steps > ol > li > strong:first-child { @apply mb-2 block font-serif text-[20px] font-medium leading-snug text-on-surface; }
 
   /* Plum CTA band */
   .sn-cta h2 { @apply mb-6 font-serif text-headline-lg-mobile text-on-primary md:text-headline-xl; }
   .sn-cta p { @apply mb-4 max-w-2xl text-body-lg text-primary-fixed; }
   .sn-cta p:has(> .btn-primary) { @apply mb-0 mt-4 flex w-full flex-col items-center justify-center gap-4 sm:flex-row; }
-  .sn-cta .btn-primary { @apply bg-surface text-primary hover:bg-surface-container; }
-  .sn-cta .btn-secondary { @apply border-white/40 bg-transparent text-on-primary hover:bg-primary-container; }
-  .sn-cta .btn-secondary svg { @apply text-on-primary; }
   .sn-cta mark[data-todo] { @apply text-on-surface; }
 }
+
+/* Inverted buttons on the plum band. Unlayered so they win over the btn-* utilities. */
+.sn-cta .btn-primary { @apply bg-surface text-primary hover:bg-surface-container; }
+.sn-cta .btn-secondary { @apply border-white/40 bg-transparent text-on-primary hover:bg-primary-container; }
+.sn-cta .btn-secondary svg { @apply text-on-primary; }

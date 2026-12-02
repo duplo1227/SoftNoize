@@ -18,5 +18,5 @@ const note = computed(() => {
 <template>
   <SiteMapEmbed v-if="props.kind === 'map'" />
   <SiteAudioBeforeAfter v-else-if="props.kind === 'audio'" :note="note" />
-  <SiteMediaTile v-else :kind="props.kind" :note="note" class="min-h-[220px]" />
+  <SiteMediaTile v-else :kind="props.kind" :note="note" :class="props.kind === 'reviews' ? 'min-h-[140px]' : 'min-h-[220px]'" />
 </template>
